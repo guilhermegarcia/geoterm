@@ -7,7 +7,7 @@ gridded world map and press Enter. The closer the cell, the more points.
 By **Guilherme D. Garcia**. Built with [Claude Code](https://claude.com/claude-code)
 (see [How it was made](#how-it-was-made)).
 
-![GeoTerm: a round of level 1 asking for Brazil, on the gridded world map](docs/screenshot.png)
+![GeoTerm after a guess: South Korea, the guess L42, the answer I43 and the line between them, 2 075 km, 573 points](docs/screenshot.png)
 
 ```
 geo-guesser          # play
