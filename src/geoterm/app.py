@@ -17,6 +17,7 @@ from textual.widgets.option_list import Option
 from . import AUTHOR, NAME, WEBSITE, __version__
 from .grid import COLS, FREE_SECONDS, ROUND_SECONDS, ROWS, Cell, distance_km, parse, partial, score, speed_factor
 from .mapview import MapView, fit
+from .palette import BLUE, FG_GUTTER, GREEN, ORANGE, RED, YELLOW
 from .store import ROUNDS, Level, Place, Progress, levels
 
 THEME = "tokyo-night"
@@ -167,7 +168,7 @@ class MenuScreen(Screen):
                 t.append(f"pass {lv.pass_avg}", style="dim")
             else:
                 passed = best >= lv.pass_avg
-                t.append(f"best {best:4.0f}", style="green" if passed else "yellow")
+                t.append(f"best {best:4.0f}", style=GREEN if passed else YELLOW)
                 t.append(f" / {lv.pass_avg}", style="dim")
             if not open_:
                 t.append("  locked", style="dim italic")
@@ -286,7 +287,7 @@ class GameScreen(Screen):
         t.append(f"   round {min(self.index + 1, len(self.targets))}/{len(self.targets)}")
         if self.results:
             a = avg(self.results)
-            t.append(f"   average {a:.0f}", style="green" if a >= lv.pass_avg else "yellow")
+            t.append(f"   average {a:.0f}", style=GREEN if a >= lv.pass_avg else YELLOW)
         t.append(f"   pass {lv.pass_avg}", style="dim")
         self.query_one("#status", Static).update(t)
 
@@ -296,22 +297,22 @@ class GameScreen(Screen):
         if self.level.kind == "country":
             t.append("FIND THIS COUNTRY", style="dim bold")
             t.append("  · aim for its capital\n", style="dim")
-            t.append(p.name, style="bold #e0af68")
+            t.append(p.name, style=f"bold {YELLOW}")
             if p.flag:
                 t.append(f"  {p.flag}")
             if self.revealed:
                 t.append(f"   capital: {p.subtitle}", style="italic")
         else:
             t.append("FIND THIS CITY\n", style="dim bold")
-            t.append(p.name, style="bold #e0af68")
+            t.append(p.name, style=f"bold {YELLOW}")
             t.append(f"   {p.subtitle}", style="italic")
         self.query_one("#banner", Static).update(t)
 
     def draw_entry(self) -> None:
-        t = Text(" › ", style="bold #ff9e64")
+        t = Text(" › ", style=f"bold {ORANGE}")
         if not self.revealed:
             if self.cmdline is not None:
-                t = Text(":", style="bold #ff9e64")
+                t = Text(":", style=f"bold {ORANGE}")
                 t.append(self.cmdline.upper(), style="bold")
                 t.append("▏")
                 cell = parse(self.cmdline)
@@ -322,9 +323,9 @@ class GameScreen(Screen):
             else:
                 t.append(self.cursor.label, style="bold")
                 if self.count:
-                    t.append(f"  {self.count}", style="bold #e0af68")
+                    t.append(f"  {self.count}", style=f"bold {YELLOW}")
                 if self.pending_g:
-                    t.append("  g", style="bold #e0af68")
+                    t.append("  g", style=f"bold {YELLOW}")
                 t.append("   H25 go to · hjkl move · w b 5 columns · ^d ^u 5 rows · Enter guess",
                          style="dim")
                 self.query_one(MapView).show(self.cursor.row, self.cursor.col)
@@ -332,16 +333,16 @@ class GameScreen(Screen):
             r = self.results[-1]
             answer = Cell.of(*r.place.coord).label
             if r.guess is None:
-                t.append("time's up", style="bold red")
+                t.append("time's up", style=f"bold {RED}")
                 t.append(f"   answer {answer}", style="bold")
-                t.append("   0 pts", style="red")
+                t.append("   0 pts", style=RED)
             else:
                 hit = r.guess.label == answer
-                t.append(r.guess.label, style="bold #7aa2f7")
+                t.append(r.guess.label, style=f"bold {BLUE}")
                 t.append(f" → answer {answer}" if not hit else "  right cell!",
-                         style="bold" if not hit else "bold green")
+                         style="bold" if not hit else f"bold {GREEN}")
                 t.append(f"   {km_text(r.km)}")
-                t.append(f"   {r.points} pts", style="bold green" if r.points >= self.level.pass_avg else "bold yellow")
+                t.append(f"   {r.points} pts", style=f"bold {GREEN}" if r.points >= self.level.pass_avg else f"bold {YELLOW}")
                 f = speed_factor(r.seconds)
                 if f < 1:
                     t.append(f" (speed ×{f:.2f})", style="dim")
@@ -359,10 +360,10 @@ class GameScreen(Screen):
             return
         width = 50
         full = round(width * left / ROUND_SECONDS)
-        colour = "#9ece6a" if spent <= FREE_SECONDS else ("#e0af68" if left > 4 else "#f7768e")
+        colour = GREEN if spent <= FREE_SECONDS else (YELLOW if left > 4 else RED)
         t = Text(" ")
         t.append("━" * full, style=colour)
-        t.append("━" * (width - full), style="#3b4261")
+        t.append("━" * (width - full), style=FG_GUTTER)
         t.append(f"  {left:4.1f}s", style="bold " + colour)
         t.append(f"  ×{speed_factor(spent):.2f}", style="dim")
         self.query_one("#clock", Static).update(t)
@@ -543,24 +544,24 @@ class SummaryScreen(Screen):
         lv = self.level
         t = Text(justify="center")
         if self.passed:
-            t.append(f"★  LEVEL {lv.number} CLEARED  ★\n\n", style="bold #9ece6a")
+            t.append(f"★  LEVEL {lv.number} CLEARED  ★\n\n", style=f"bold {GREEN}")
         else:
-            t.append(f"LEVEL {lv.number} NOT CLEARED YET\n\n", style="bold #e0af68")
+            t.append(f"LEVEL {lv.number} NOT CLEARED YET\n\n", style=f"bold {YELLOW}")
         t.append(f"average {self.average:.0f}", style="bold")
         t.append(f"  ·  pass mark {lv.pass_avg}", style="dim")
         if self.prev_best is None or self.average > self.prev_best:
-            t.append("  ·  new best!" if self.prev_best is not None else "  ·  first try", style="bold #ff9e64")
+            t.append("  ·  new best!" if self.prev_best is not None else "  ·  first try", style=f"bold {ORANGE}")
         else:
             t.append(f"  ·  best {self.prev_best:.0f}", style="dim")
         t.append("\n\n")
         if self.passed and self.next:
             t.append("Press Enter for level ", style="bold")
-            t.append(f"{self.next.number} · {self.next.title}", style="bold #7aa2f7")
+            t.append(f"{self.next.number} · {self.next.title}", style=f"bold {BLUE}")
         elif self.passed:
             t.append("That was the last level: the whole world is yours.\nPress Enter for the menu.",
                      style="bold")
         else:
-            t.append(f"{lv.pass_avg - self.average:.0f} points short. ", style="#e0af68")
+            t.append(f"{lv.pass_avg - self.average:.0f} points short. ", style=YELLOW)
             t.append("Press Enter to try again.", style="bold")
         return t
 
@@ -573,7 +574,7 @@ class SummaryScreen(Screen):
             answer = Cell.of(*r.place.coord).label
             name = r.place.name if lv.kind == "country" else f"{r.place.name}, {r.place.subtitle}"
             t.append(f"{i:>2} {name[:33]:<33}")
-            t.append(f"{r.guess.label if r.guess else '—':>6}", style="#7aa2f7")
+            t.append(f"{r.guess.label if r.guess else '—':>6}", style=BLUE)
             t.append(f"{answer:>8}")
             t.append(f"{km_text(r.km) if r.km is not None else 'time up':>11}", style="dim")
             t.append(f"{r.points:>8}\n", style="bold")

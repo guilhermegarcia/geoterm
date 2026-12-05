@@ -17,23 +17,25 @@ from rich.text import Text
 from textual.widgets import Static
 
 from .grid import COLS, DOTS_X, DOTS_Y, LAT_BOTTOM, LAT_TOP, ROWS, Cell
+from .palette import BG, BG_DARK, BLUE, BLUE0, FG, GREEN, PURPLE, RED, YELLOW
 from .store import islands, land
 
-# tokyo-night colours. SEA is [col % 2][row % 2].
-SEA = (("#16161e", "#1c1d29"), ("#2b2e40", "#323549"))
-ROW_BAND = ("#16161e", "#2b2e40")  # behind the row letters
-LABEL_FG = "#c0caf5"
-LABEL_LIT = "#e0af68"  # the row / column under the cursor
-LAND = "#7f9f5f"
-LAND_LIT = "#c3e88d"
+# tokyo-night colours (palette.py); the remaining hex codes are tints between its
+# background shades, for the banded sea and the cursor. SEA is [col % 2][row % 2].
+SEA = ((BG_DARK, "#1c1d29"), ("#2b2e40", "#323549"))
+ROW_BAND = (BG_DARK, "#2b2e40")  # behind the row letters
+LABEL_FG = FG
+LABEL_LIT = YELLOW  # the row / column under the cursor
+LAND = "#6f5a9a"  # PURPLE toned down: 65 % PURPLE, 35 % BG
+LAND_LIT = PURPLE
 CROSS = "#2a3a66"  # the cursor's row and column
-AIM = "#3d59a1"  # the cursor's cell
-GUESS = "#7aa2f7"
-TARGET = "#f7768e"
+AIM = BLUE0  # the cursor's cell
+GUESS = BLUE
+TARGET = RED
 TARGET_CELL = "#4a2a35"
-HIT = "#9ece6a"  # guess in the right cell
-LINE = "#e0af68"
-DARK = "#1a1b26"
+HIT = GREEN  # guess in the right cell
+LINE = YELLOW
+DARK = BG
 
 # Glyph for each 2×4 dot pattern; dot (dx, dy) is bit 2·dy + dx.
 OCTANTS = (
