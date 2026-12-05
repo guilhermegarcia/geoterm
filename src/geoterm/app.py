@@ -275,8 +275,7 @@ class GameScreen(Screen):
         self.started = time.monotonic()
         self.draw_status()
         self.draw_banner()
-        self.draw_entry()
-        self.query_one(MapView).show()
+        self.draw_entry()  # also draws the map with the cursor
         self.tick()
 
     def draw_status(self) -> None:

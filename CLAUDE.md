@@ -34,6 +34,12 @@ projects Conjugo (`~/Repos/conj`) and Lexis (`~/Repos/lexis`): same repo style, 
 - Map glyphs: octant blocks by default (Ghostty draws them), `--braille` fallback.
   Cells scale with the window (`mapview.fit`), at least 2 × 1 characters.
 
+## Screenshot
+
+`docs/screenshot.png` (the only one, by the user's choice) is a CleanShot capture the
+user takes of a real round in Ghostty, one tab, no tab bar. Ask for a new one after
+visible UI changes; not Textual's SVG export.
+
 ## Commands
 
 - `uv run pytest -q`: tests.
