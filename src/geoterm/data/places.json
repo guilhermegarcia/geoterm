@@ -1,0 +1,6228 @@
+[
+ {
+  "level": 1,
+  "title": "Countries: The Icons",
+  "description": "The world’s most recognizable countries.",
+  "pass_avg": 500,
+  "kind": "country",
+  "places": [
+   {
+    "name": "Argentina",
+    "subtitle": "Buenos Aires",
+    "flag": "🇦🇷",
+    "lat": -34.61315,
+    "lon": -58.37723
+   },
+   {
+    "name": "Australia",
+    "subtitle": "Canberra",
+    "flag": "🇦🇺",
+    "lat": -35.28346,
+    "lon": 149.12807
+   },
+   {
+    "name": "Brazil",
+    "subtitle": "Brasília",
+    "flag": "🇧🇷",
+    "lat": -15.77972,
+    "lon": -47.92972
+   },
+   {
+    "name": "Canada",
+    "subtitle": "Ottawa",
+    "flag": "🇨🇦",
+    "lat": 45.41117,
+    "lon": -75.69812
+   },
+   {
+    "name": "China",
+    "subtitle": "Beijing",
+    "flag": "🇨🇳",
+    "lat": 39.9075,
+    "lon": 116.39723
+   },
+   {
+    "name": "Germany",
+    "subtitle": "Berlin",
+    "flag": "🇩🇪",
+    "lat": 52.52437,
+    "lon": 13.41053
+   },
+   {
+    "name": "Egypt",
+    "subtitle": "Cairo",
+    "flag": "🇪🇬",
+    "lat": 30.06263,
+    "lon": 31.24967
+   },
+   {
+    "name": "Spain",
+    "subtitle": "Madrid",
+    "flag": "🇪🇸",
+    "lat": 40.4165,
+    "lon": -3.70256
+   },
+   {
+    "name": "France",
+    "subtitle": "Paris",
+    "flag": "🇫🇷",
+    "lat": 48.85341,
+    "lon": 2.3488
+   },
+   {
+    "name": "United Kingdom",
+    "subtitle": "London",
+    "flag": "🇬🇧",
+    "lat": 51.50853,
+    "lon": -0.12574
+   },
+   {
+    "name": "Greece",
+    "subtitle": "Athens",
+    "flag": "🇬🇷",
+    "lat": 37.98376,
+    "lon": 23.72784
+   },
+   {
+    "name": "Indonesia",
+    "subtitle": "Jakarta",
+    "flag": "🇮🇩",
+    "lat": -6.21462,
+    "lon": 106.84513
+   },
+   {
+    "name": "India",
+    "subtitle": "New Delhi",
+    "flag": "🇮🇳",
+    "lat": 28.62137,
+    "lon": 77.2148
+   },
+   {
+    "name": "Italy",
+    "subtitle": "Rome",
+    "flag": "🇮🇹",
+    "lat": 41.89193,
+    "lon": 12.51133
+   },
+   {
+    "name": "Japan",
+    "subtitle": "Tokyo",
+    "flag": "🇯🇵",
+    "lat": 35.6895,
+    "lon": 139.69171
+   },
+   {
+    "name": "Kenya",
+    "subtitle": "Nairobi",
+    "flag": "🇰🇪",
+    "lat": -1.28333,
+    "lon": 36.81667
+   },
+   {
+    "name": "South Korea",
+    "subtitle": "Seoul",
+    "flag": "🇰🇷",
+    "lat": 37.566,
+    "lon": 126.9784
+   },
+   {
+    "name": "Mexico",
+    "subtitle": "Mexico City",
+    "flag": "🇲🇽",
+    "lat": 19.42847,
+    "lon": -99.12766
+   },
+   {
+    "name": "Nigeria",
+    "subtitle": "Abuja",
+    "flag": "🇳🇬",
+    "lat": 9.05785,
+    "lon": 7.49508
+   },
+   {
+    "name": "Norway",
+    "subtitle": "Oslo",
+    "flag": "🇳🇴",
+    "lat": 59.91273,
+    "lon": 10.74609
+   },
+   {
+    "name": "Poland",
+    "subtitle": "Warsaw",
+    "flag": "🇵🇱",
+    "lat": 52.22977,
+    "lon": 21.01178
+   },
+   {
+    "name": "Portugal",
+    "subtitle": "Lisbon",
+    "flag": "🇵🇹",
+    "lat": 38.72509,
+    "lon": -9.1498
+   },
+   {
+    "name": "Russia",
+    "subtitle": "Moscow",
+    "flag": "🇷🇺",
+    "lat": 55.75204,
+    "lon": 37.61781
+   },
+   {
+    "name": "Saudi Arabia",
+    "subtitle": "Riyadh",
+    "flag": "🇸🇦",
+    "lat": 24.68773,
+    "lon": 46.72185
+   },
+   {
+    "name": "Sweden",
+    "subtitle": "Stockholm",
+    "flag": "🇸🇪",
+    "lat": 59.32938,
+    "lon": 18.06871
+   },
+   {
+    "name": "Thailand",
+    "subtitle": "Bangkok",
+    "flag": "🇹🇭",
+    "lat": 13.75398,
+    "lon": 100.50144
+   },
+   {
+    "name": "Türkiye",
+    "subtitle": "Ankara",
+    "flag": "🇹🇷",
+    "lat": 39.91987,
+    "lon": 32.85427
+   },
+   {
+    "name": "Ukraine",
+    "subtitle": "Kyiv",
+    "flag": "🇺🇦",
+    "lat": 50.45466,
+    "lon": 30.5238
+   },
+   {
+    "name": "United States",
+    "subtitle": "Washington D.C.",
+    "flag": "🇺🇸",
+    "lat": 38.89511,
+    "lon": -77.03637
+   },
+   {
+    "name": "South Africa",
+    "subtitle": "Pretoria",
+    "flag": "🇿🇦",
+    "lat": -25.74486,
+    "lon": 28.18783
+   }
+  ]
+ },
+ {
+  "level": 2,
+  "title": "Countries: Getting Bigger",
+  "description": "A broader set of countries, largest first.",
+  "pass_avg": 520,
+  "kind": "country",
+  "places": [
+   {
+    "name": "Kazakhstan",
+    "subtitle": "Astana",
+    "flag": "🇰🇿",
+    "lat": 51.1801,
+    "lon": 71.44598
+   },
+   {
+    "name": "Algeria",
+    "subtitle": "Algiers",
+    "flag": "🇩🇿",
+    "lat": 36.73225,
+    "lon": 3.08746
+   },
+   {
+    "name": "DR Congo",
+    "subtitle": "Kinshasa",
+    "flag": "🇨🇩",
+    "lat": -4.32758,
+    "lon": 15.31357
+   },
+   {
+    "name": "Greenland",
+    "subtitle": "Nuuk",
+    "flag": "🇬🇱",
+    "lat": 64.18347,
+    "lon": -51.72157
+   },
+   {
+    "name": "Sudan",
+    "subtitle": "Khartoum",
+    "flag": "🇸🇩",
+    "lat": 15.55177,
+    "lon": 32.53241
+   },
+   {
+    "name": "Libya",
+    "subtitle": "Tripoli",
+    "flag": "🇱🇾",
+    "lat": 32.88743,
+    "lon": 13.18733
+   },
+   {
+    "name": "Iran",
+    "subtitle": "Tehran",
+    "flag": "🇮🇷",
+    "lat": 35.69439,
+    "lon": 51.42151
+   },
+   {
+    "name": "Mongolia",
+    "subtitle": "Ulan Bator",
+    "flag": "🇲🇳",
+    "lat": 47.90771,
+    "lon": 106.88324
+   },
+   {
+    "name": "Peru",
+    "subtitle": "Lima",
+    "flag": "🇵🇪",
+    "lat": -12.04318,
+    "lon": -77.02824
+   },
+   {
+    "name": "Chad",
+    "subtitle": "N'Djamena",
+    "flag": "🇹🇩",
+    "lat": 12.10672,
+    "lon": 15.0444
+   },
+   {
+    "name": "Niger",
+    "subtitle": "Niamey",
+    "flag": "🇳🇪",
+    "lat": 13.51366,
+    "lon": 2.1098
+   },
+   {
+    "name": "Angola",
+    "subtitle": "Luanda",
+    "flag": "🇦🇴",
+    "lat": -8.83682,
+    "lon": 13.23432
+   },
+   {
+    "name": "Mali",
+    "subtitle": "Bamako",
+    "flag": "🇲🇱",
+    "lat": 12.60915,
+    "lon": -7.97522
+   },
+   {
+    "name": "Colombia",
+    "subtitle": "Bogotá",
+    "flag": "🇨🇴",
+    "lat": 4.60971,
+    "lon": -74.08175
+   },
+   {
+    "name": "Ethiopia",
+    "subtitle": "Addis Ababa",
+    "flag": "🇪🇹",
+    "lat": 9.02497,
+    "lon": 38.74689
+   },
+   {
+    "name": "Bolivia",
+    "subtitle": "Sucre",
+    "flag": "🇧🇴",
+    "lat": -19.03332,
+    "lon": -65.26274
+   },
+   {
+    "name": "Mauritania",
+    "subtitle": "Nouakchott",
+    "flag": "🇲🇷",
+    "lat": 18.08581,
+    "lon": -15.9785
+   },
+   {
+    "name": "Tanzania",
+    "subtitle": "Dodoma",
+    "flag": "🇹🇿",
+    "lat": -6.17221,
+    "lon": 35.73947
+   },
+   {
+    "name": "Venezuela",
+    "subtitle": "Caracas",
+    "flag": "🇻🇪",
+    "lat": 10.48801,
+    "lon": -66.87919
+   },
+   {
+    "name": "Pakistan",
+    "subtitle": "Islamabad",
+    "flag": "🇵🇰",
+    "lat": 33.72148,
+    "lon": 73.04329
+   },
+   {
+    "name": "Namibia",
+    "subtitle": "Windhoek",
+    "flag": "🇳🇦",
+    "lat": -22.55941,
+    "lon": 17.08323
+   },
+   {
+    "name": "Mozambique",
+    "subtitle": "Maputo",
+    "flag": "🇲🇿",
+    "lat": -25.96553,
+    "lon": 32.58322
+   },
+   {
+    "name": "Chile",
+    "subtitle": "Santiago",
+    "flag": "🇨🇱",
+    "lat": -33.45694,
+    "lon": -70.64827
+   },
+   {
+    "name": "Zambia",
+    "subtitle": "Lusaka",
+    "flag": "🇿🇲",
+    "lat": -15.40669,
+    "lon": 28.28713
+   },
+   {
+    "name": "Myanmar",
+    "subtitle": "Naypyidaw",
+    "flag": "🇲🇲",
+    "lat": 19.745,
+    "lon": 96.12972
+   },
+   {
+    "name": "Afghanistan",
+    "subtitle": "Kabul",
+    "flag": "🇦🇫",
+    "lat": 34.52813,
+    "lon": 69.17233
+   },
+   {
+    "name": "Somalia",
+    "subtitle": "Mogadishu",
+    "flag": "🇸🇴",
+    "lat": 2.03711,
+    "lon": 45.34375
+   },
+   {
+    "name": "Central African Republic",
+    "subtitle": "Bangui",
+    "flag": "🇨🇫",
+    "lat": 4.36122,
+    "lon": 18.55496
+   },
+   {
+    "name": "South Sudan",
+    "subtitle": "Juba",
+    "flag": "🇸🇸",
+    "lat": 4.85165,
+    "lon": 31.58247
+   },
+   {
+    "name": "Madagascar",
+    "subtitle": "Antananarivo",
+    "flag": "🇲🇬",
+    "lat": -18.91368,
+    "lon": 47.53613
+   },
+   {
+    "name": "Botswana",
+    "subtitle": "Gaborone",
+    "flag": "🇧🇼",
+    "lat": -24.65451,
+    "lon": 25.90859
+   },
+   {
+    "name": "Yemen",
+    "subtitle": "Sana'a",
+    "flag": "🇾🇪",
+    "lat": 15.35452,
+    "lon": 44.20646
+   },
+   {
+    "name": "Turkmenistan",
+    "subtitle": "Ashgabat",
+    "flag": "🇹🇲",
+    "lat": 37.95,
+    "lon": 58.38333
+   },
+   {
+    "name": "Cameroon",
+    "subtitle": "Yaoundé",
+    "flag": "🇨🇲",
+    "lat": 3.86667,
+    "lon": 11.51667
+   },
+   {
+    "name": "Papua New Guinea",
+    "subtitle": "Port Moresby",
+    "flag": "🇵🇬",
+    "lat": -9.47723,
+    "lon": 147.15089
+   },
+   {
+    "name": "Uzbekistan",
+    "subtitle": "Tashkent",
+    "flag": "🇺🇿",
+    "lat": 41.26465,
+    "lon": 69.21627
+   },
+   {
+    "name": "Morocco",
+    "subtitle": "Rabat",
+    "flag": "🇲🇦",
+    "lat": 34.01325,
+    "lon": -6.83255
+   },
+   {
+    "name": "Iraq",
+    "subtitle": "Baghdad",
+    "flag": "🇮🇶",
+    "lat": 33.34058,
+    "lon": 44.40088
+   },
+   {
+    "name": "Paraguay",
+    "subtitle": "Asunción",
+    "flag": "🇵🇾",
+    "lat": -25.28646,
+    "lon": -57.647
+   },
+   {
+    "name": "Zimbabwe",
+    "subtitle": "Harare",
+    "flag": "🇿🇼",
+    "lat": -17.82772,
+    "lon": 31.05337
+   },
+   {
+    "name": "Philippines",
+    "subtitle": "Manila",
+    "flag": "🇵🇭",
+    "lat": 14.6042,
+    "lon": 120.9822
+   },
+   {
+    "name": "Republic of the Congo",
+    "subtitle": "Brazzaville",
+    "flag": "🇨🇬",
+    "lat": -4.26613,
+    "lon": 15.28318
+   },
+   {
+    "name": "Finland",
+    "subtitle": "Helsinki",
+    "flag": "🇫🇮",
+    "lat": 60.16952,
+    "lon": 24.93545
+   },
+   {
+    "name": "Vietnam",
+    "subtitle": "Hanoi",
+    "flag": "🇻🇳",
+    "lat": 21.0245,
+    "lon": 105.84117
+   },
+   {
+    "name": "Malaysia",
+    "subtitle": "Kuala Lumpur",
+    "flag": "🇲🇾",
+    "lat": 3.1412,
+    "lon": 101.68653
+   },
+   {
+    "name": "Ivory Coast",
+    "subtitle": "Yamoussoukro",
+    "flag": "🇨🇮",
+    "lat": 6.82055,
+    "lon": -5.27674
+   },
+   {
+    "name": "Oman",
+    "subtitle": "Muscat",
+    "flag": "🇴🇲",
+    "lat": 23.58413,
+    "lon": 58.40778
+   },
+   {
+    "name": "Ecuador",
+    "subtitle": "Quito",
+    "flag": "🇪🇨",
+    "lat": -0.22985,
+    "lon": -78.52495
+   },
+   {
+    "name": "Burkina Faso",
+    "subtitle": "Ouagadougou",
+    "flag": "🇧🇫",
+    "lat": 12.36566,
+    "lon": -1.53388
+   },
+   {
+    "name": "New Zealand",
+    "subtitle": "Wellington",
+    "flag": "🇳🇿",
+    "lat": -41.28664,
+    "lon": 174.77557
+   },
+   {
+    "name": "Gabon",
+    "subtitle": "Libreville",
+    "flag": "🇬🇦",
+    "lat": 0.39241,
+    "lon": 9.45356
+   }
+  ]
+ },
+ {
+  "level": 3,
+  "title": "Countries: Mid-Size",
+  "description": "Countries you may need to think about.",
+  "pass_avg": 540,
+  "kind": "country",
+  "places": [
+   {
+    "name": "Western Sahara",
+    "subtitle": "El Aaiún",
+    "flag": "🇪🇭",
+    "lat": 27.1418,
+    "lon": -13.18797
+   },
+   {
+    "name": "Guinea",
+    "subtitle": "Conakry",
+    "flag": "🇬🇳",
+    "lat": 9.53795,
+    "lon": -13.67729
+   },
+   {
+    "name": "Uganda",
+    "subtitle": "Kampala",
+    "flag": "🇺🇬",
+    "lat": 0.31628,
+    "lon": 32.58219
+   },
+   {
+    "name": "Ghana",
+    "subtitle": "Accra",
+    "flag": "🇬🇭",
+    "lat": 5.55602,
+    "lon": -0.1969
+   },
+   {
+    "name": "Romania",
+    "subtitle": "Bucharest",
+    "flag": "🇷🇴",
+    "lat": 44.43225,
+    "lon": 26.10626
+   },
+   {
+    "name": "Laos",
+    "subtitle": "Vientiane",
+    "flag": "🇱🇦",
+    "lat": 17.96667,
+    "lon": 102.6
+   },
+   {
+    "name": "Guyana",
+    "subtitle": "Georgetown",
+    "flag": "🇬🇾",
+    "lat": 6.80448,
+    "lon": -58.15527
+   },
+   {
+    "name": "Belarus",
+    "subtitle": "Minsk",
+    "flag": "🇧🇾",
+    "lat": 53.90019,
+    "lon": 27.56653
+   },
+   {
+    "name": "Kyrgyzstan",
+    "subtitle": "Bishkek",
+    "flag": "🇰🇬",
+    "lat": 42.87,
+    "lon": 74.59
+   },
+   {
+    "name": "Senegal",
+    "subtitle": "Dakar",
+    "flag": "🇸🇳",
+    "lat": 14.6937,
+    "lon": -17.44406
+   },
+   {
+    "name": "Syria",
+    "subtitle": "Damascus",
+    "flag": "🇸🇾",
+    "lat": 33.5102,
+    "lon": 36.29128
+   },
+   {
+    "name": "Cambodia",
+    "subtitle": "Phnom Penh",
+    "flag": "🇰🇭",
+    "lat": 11.56245,
+    "lon": 104.91601
+   },
+   {
+    "name": "Uruguay",
+    "subtitle": "Montevideo",
+    "flag": "🇺🇾",
+    "lat": -34.90328,
+    "lon": -56.18816
+   },
+   {
+    "name": "Suriname",
+    "subtitle": "Paramaribo",
+    "flag": "🇸🇷",
+    "lat": 5.86638,
+    "lon": -55.16682
+   },
+   {
+    "name": "Tunisia",
+    "subtitle": "Tunis",
+    "flag": "🇹🇳",
+    "lat": 36.81897,
+    "lon": 10.16579
+   },
+   {
+    "name": "Bangladesh",
+    "subtitle": "Dhaka",
+    "flag": "🇧🇩",
+    "lat": 23.7104,
+    "lon": 90.40744
+   },
+   {
+    "name": "Nepal",
+    "subtitle": "Kathmandu",
+    "flag": "🇳🇵",
+    "lat": 27.70169,
+    "lon": 85.3206
+   },
+   {
+    "name": "Tajikistan",
+    "subtitle": "Dushanbe",
+    "flag": "🇹🇯",
+    "lat": 38.53575,
+    "lon": 68.77905
+   },
+   {
+    "name": "Nicaragua",
+    "subtitle": "Managua",
+    "flag": "🇳🇮",
+    "lat": 12.13282,
+    "lon": -86.2504
+   },
+   {
+    "name": "North Korea",
+    "subtitle": "Pyongyang",
+    "flag": "🇰🇵",
+    "lat": 39.03385,
+    "lon": 125.75432
+   },
+   {
+    "name": "Malawi",
+    "subtitle": "Lilongwe",
+    "flag": "🇲🇼",
+    "lat": -13.96692,
+    "lon": 33.78725
+   },
+   {
+    "name": "Eritrea",
+    "subtitle": "Asmara",
+    "flag": "🇪🇷",
+    "lat": 15.33805,
+    "lon": 38.93184
+   },
+   {
+    "name": "Benin",
+    "subtitle": "Porto-Novo",
+    "flag": "🇧🇯",
+    "lat": 6.49646,
+    "lon": 2.60359
+   },
+   {
+    "name": "Honduras",
+    "subtitle": "Tegucigalpa",
+    "flag": "🇭🇳",
+    "lat": 14.0818,
+    "lon": -87.20681
+   },
+   {
+    "name": "Liberia",
+    "subtitle": "Monrovia",
+    "flag": "🇱🇷",
+    "lat": 6.30054,
+    "lon": -10.7969
+   },
+   {
+    "name": "Bulgaria",
+    "subtitle": "Sofia",
+    "flag": "🇧🇬",
+    "lat": 42.69751,
+    "lon": 23.32415
+   },
+   {
+    "name": "Cuba",
+    "subtitle": "Havana",
+    "flag": "🇨🇺",
+    "lat": 23.13302,
+    "lon": -82.38304
+   },
+   {
+    "name": "Guatemala",
+    "subtitle": "Guatemala City",
+    "flag": "🇬🇹",
+    "lat": 14.64072,
+    "lon": -90.51327
+   },
+   {
+    "name": "Iceland",
+    "subtitle": "Reykjavik",
+    "flag": "🇮🇸",
+    "lat": 64.13548,
+    "lon": -21.89541
+   },
+   {
+    "name": "Hungary",
+    "subtitle": "Budapest",
+    "flag": "🇭🇺",
+    "lat": 47.49835,
+    "lon": 19.04045
+   },
+   {
+    "name": "Jordan",
+    "subtitle": "Amman",
+    "flag": "🇯🇴",
+    "lat": 31.95522,
+    "lon": 35.94503
+   },
+   {
+    "name": "Serbia",
+    "subtitle": "Belgrade",
+    "flag": "🇷🇸",
+    "lat": 44.80401,
+    "lon": 20.46513
+   },
+   {
+    "name": "Azerbaijan",
+    "subtitle": "Baku",
+    "flag": "🇦🇿",
+    "lat": 40.37767,
+    "lon": 49.89201
+   },
+   {
+    "name": "Austria",
+    "subtitle": "Vienna",
+    "flag": "🇦🇹",
+    "lat": 48.20849,
+    "lon": 16.37208
+   },
+   {
+    "name": "United Arab Emirates",
+    "subtitle": "Abu Dhabi",
+    "flag": "🇦🇪",
+    "lat": 24.45118,
+    "lon": 54.39696
+   },
+   {
+    "name": "Czechia",
+    "subtitle": "Prague",
+    "flag": "🇨🇿",
+    "lat": 50.08804,
+    "lon": 14.42076
+   },
+   {
+    "name": "Panama",
+    "subtitle": "Panama City",
+    "flag": "🇵🇦",
+    "lat": 8.9936,
+    "lon": -79.51973
+   },
+   {
+    "name": "Sierra Leone",
+    "subtitle": "Freetown",
+    "flag": "🇸🇱",
+    "lat": 8.48714,
+    "lon": -13.2356
+   },
+   {
+    "name": "Ireland",
+    "subtitle": "Dublin",
+    "flag": "🇮🇪",
+    "lat": 53.33306,
+    "lon": -6.24889
+   },
+   {
+    "name": "Georgia",
+    "subtitle": "Tbilisi",
+    "flag": "🇬🇪",
+    "lat": 41.69143,
+    "lon": 44.83412
+   },
+   {
+    "name": "Sri Lanka",
+    "subtitle": "Colombo",
+    "flag": "🇱🇰",
+    "lat": 6.93548,
+    "lon": 79.84868
+   },
+   {
+    "name": "Lithuania",
+    "subtitle": "Vilnius",
+    "flag": "🇱🇹",
+    "lat": 54.68916,
+    "lon": 25.2798
+   },
+   {
+    "name": "Latvia",
+    "subtitle": "Riga",
+    "flag": "🇱🇻",
+    "lat": 56.946,
+    "lon": 24.10589
+   },
+   {
+    "name": "Togo",
+    "subtitle": "Lomé",
+    "flag": "🇹🇬",
+    "lat": 6.12874,
+    "lon": 1.22154
+   },
+   {
+    "name": "Croatia",
+    "subtitle": "Zagreb",
+    "flag": "🇭🇷",
+    "lat": 45.81444,
+    "lon": 15.97798
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "subtitle": "Sarajevo",
+    "flag": "🇧🇦",
+    "lat": 43.84864,
+    "lon": 18.35644
+   },
+   {
+    "name": "Costa Rica",
+    "subtitle": "San José",
+    "flag": "🇨🇷",
+    "lat": 10.95192,
+    "lon": -85.13572
+   },
+   {
+    "name": "Slovakia",
+    "subtitle": "Bratislava",
+    "flag": "🇸🇰",
+    "lat": 48.14816,
+    "lon": 17.10674
+   },
+   {
+    "name": "Dominican Republic",
+    "subtitle": "Santo Domingo",
+    "flag": "🇩🇴",
+    "lat": 18.47186,
+    "lon": -69.89232
+   },
+   {
+    "name": "Estonia",
+    "subtitle": "Tallinn",
+    "flag": "🇪🇪",
+    "lat": 59.43696,
+    "lon": 24.75353
+   },
+   {
+    "name": "Denmark",
+    "subtitle": "Copenhagen",
+    "flag": "🇩🇰",
+    "lat": 55.67594,
+    "lon": 12.56553
+   }
+  ]
+ },
+ {
+  "level": 4,
+  "title": "Countries: Lesser-Known",
+  "description": "Smaller, less familiar countries.",
+  "pass_avg": 560,
+  "kind": "country",
+  "places": [
+   {
+    "name": "Netherlands",
+    "subtitle": "Amsterdam",
+    "flag": "🇳🇱",
+    "lat": 52.37403,
+    "lon": 4.88969
+   },
+   {
+    "name": "Switzerland",
+    "subtitle": "Bern",
+    "flag": "🇨🇭",
+    "lat": 46.94809,
+    "lon": 7.44744
+   },
+   {
+    "name": "Bhutan",
+    "subtitle": "Thimphu",
+    "flag": "🇧🇹",
+    "lat": 27.46609,
+    "lon": 89.64191
+   },
+   {
+    "name": "Taiwan",
+    "subtitle": "Taipei",
+    "flag": "🇹🇼",
+    "lat": 25.05306,
+    "lon": 121.52639
+   },
+   {
+    "name": "Guinea-Bissau",
+    "subtitle": "Bissau",
+    "flag": "🇬🇼",
+    "lat": 11.86357,
+    "lon": -15.59767
+   },
+   {
+    "name": "Moldova",
+    "subtitle": "Chișinău",
+    "flag": "🇲🇩",
+    "lat": 47.00902,
+    "lon": 28.85938
+   },
+   {
+    "name": "Belgium",
+    "subtitle": "Brussels",
+    "flag": "🇧🇪",
+    "lat": 50.85045,
+    "lon": 4.34878
+   },
+   {
+    "name": "Lesotho",
+    "subtitle": "Maseru",
+    "flag": "🇱🇸",
+    "lat": -29.31667,
+    "lon": 27.48333
+   },
+   {
+    "name": "Armenia",
+    "subtitle": "Yerevan",
+    "flag": "🇦🇲",
+    "lat": 40.17765,
+    "lon": 44.5126
+   },
+   {
+    "name": "Solomon Islands",
+    "subtitle": "Honiara",
+    "flag": "🇸🇧",
+    "lat": -9.43333,
+    "lon": 159.95
+   },
+   {
+    "name": "Albania",
+    "subtitle": "Tirana",
+    "flag": "🇦🇱",
+    "lat": 41.32744,
+    "lon": 19.81866
+   },
+   {
+    "name": "Equatorial Guinea",
+    "subtitle": "Malabo",
+    "flag": "🇬🇶",
+    "lat": 3.75578,
+    "lon": 8.78166
+   },
+   {
+    "name": "Burundi",
+    "subtitle": "Gitega",
+    "flag": "🇧🇮",
+    "lat": -3.42708,
+    "lon": 29.92463
+   },
+   {
+    "name": "Haiti",
+    "subtitle": "Port-au-Prince",
+    "flag": "🇭🇹",
+    "lat": 18.54349,
+    "lon": -72.33881
+   },
+   {
+    "name": "Rwanda",
+    "subtitle": "Kigali",
+    "flag": "🇷🇼",
+    "lat": -1.94995,
+    "lon": 30.05885
+   },
+   {
+    "name": "North Macedonia",
+    "subtitle": "Skopje",
+    "flag": "🇲🇰",
+    "lat": 41.99646,
+    "lon": 21.43141
+   },
+   {
+    "name": "Djibouti",
+    "subtitle": "Djibouti",
+    "flag": "🇩🇯",
+    "lat": 11.58901,
+    "lon": 43.14503
+   },
+   {
+    "name": "Belize",
+    "subtitle": "Belmopan",
+    "flag": "🇧🇿",
+    "lat": 17.25376,
+    "lon": -88.76401
+   },
+   {
+    "name": "El Salvador",
+    "subtitle": "San Salvador",
+    "flag": "🇸🇻",
+    "lat": 13.68935,
+    "lon": -89.18718
+   },
+   {
+    "name": "Israel",
+    "subtitle": "Jerusalem",
+    "flag": "🇮🇱",
+    "lat": 31.76904,
+    "lon": 35.21633
+   },
+   {
+    "name": "Slovenia",
+    "subtitle": "Ljubljana",
+    "flag": "🇸🇮",
+    "lat": 46.05108,
+    "lon": 14.50513
+   },
+   {
+    "name": "New Caledonia",
+    "subtitle": "Nouméa",
+    "flag": "🇳🇨",
+    "lat": -22.27407,
+    "lon": 166.44884
+   },
+   {
+    "name": "Fiji",
+    "subtitle": "Suva",
+    "flag": "🇫🇯",
+    "lat": -18.13683,
+    "lon": 178.42531
+   },
+   {
+    "name": "Kuwait",
+    "subtitle": "Kuwait City",
+    "flag": "🇰🇼",
+    "lat": 29.367,
+    "lon": 47.97429
+   },
+   {
+    "name": "Eswatini",
+    "subtitle": "Lobamba",
+    "flag": "🇸🇿",
+    "lat": -26.46667,
+    "lon": 31.2
+   },
+   {
+    "name": "Timor-Leste",
+    "subtitle": "Dili",
+    "flag": "🇹🇱",
+    "lat": -8.55861,
+    "lon": 125.57361
+   },
+   {
+    "name": "Bahamas",
+    "subtitle": "Nassau",
+    "flag": "🇧🇸",
+    "lat": 25.05823,
+    "lon": -77.34306
+   },
+   {
+    "name": "Montenegro",
+    "subtitle": "Podgorica",
+    "flag": "🇲🇪",
+    "lat": 42.44124,
+    "lon": 19.26309
+   },
+   {
+    "name": "Vanuatu",
+    "subtitle": "Port Vila",
+    "flag": "🇻🇺",
+    "lat": -17.73648,
+    "lon": 168.31366
+   },
+   {
+    "name": "Falkland Islands",
+    "subtitle": "Stanley",
+    "flag": "🇫🇰",
+    "lat": -51.69382,
+    "lon": -57.85701
+   },
+   {
+    "name": "Qatar",
+    "subtitle": "Doha",
+    "flag": "🇶🇦",
+    "lat": 25.28545,
+    "lon": 51.53096
+   },
+   {
+    "name": "Jamaica",
+    "subtitle": "Kingston",
+    "flag": "🇯🇲",
+    "lat": 17.99702,
+    "lon": -76.79358
+   },
+   {
+    "name": "Gambia",
+    "subtitle": "Banjul",
+    "flag": "🇬🇲",
+    "lat": 13.45274,
+    "lon": -16.57803
+   },
+   {
+    "name": "Lebanon",
+    "subtitle": "Beirut",
+    "flag": "🇱🇧",
+    "lat": 33.89332,
+    "lon": 35.50157
+   },
+   {
+    "name": "Cyprus",
+    "subtitle": "Nicosia",
+    "flag": "🇨🇾",
+    "lat": 35.17284,
+    "lon": 33.35397
+   },
+   {
+    "name": "Puerto Rico",
+    "subtitle": "San Juan",
+    "flag": "🇵🇷",
+    "lat": 18.46633,
+    "lon": -66.10572
+   },
+   {
+    "name": "French Southern and Antarctic Lands",
+    "subtitle": "Port-aux-Français",
+    "flag": "🇹🇫",
+    "lat": -49.34916,
+    "lon": 70.21937
+   },
+   {
+    "name": "Palestine",
+    "subtitle": "Ramallah",
+    "flag": "🇵🇸",
+    "lat": 31.89964,
+    "lon": 35.20422
+   },
+   {
+    "name": "Brunei",
+    "subtitle": "Bandar Seri Begawan",
+    "flag": "🇧🇳",
+    "lat": 4.89035,
+    "lon": 114.94006
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "subtitle": "Port of Spain",
+    "flag": "🇹🇹",
+    "lat": 10.66668,
+    "lon": -61.51889
+   },
+   {
+    "name": "French Polynesia",
+    "subtitle": "Papeetē",
+    "flag": "🇵🇫",
+    "lat": -17.5347,
+    "lon": -149.56843
+   },
+   {
+    "name": "Cape Verde",
+    "subtitle": "Praia",
+    "flag": "🇨🇻",
+    "lat": 14.93152,
+    "lon": -23.51254
+   },
+   {
+    "name": "South Georgia",
+    "subtitle": "King Edward Point",
+    "flag": "🇬🇸",
+    "lat": -54.28111,
+    "lon": -36.5092
+   },
+   {
+    "name": "Samoa",
+    "subtitle": "Apia",
+    "flag": "🇼🇸",
+    "lat": -13.83333,
+    "lon": -171.76666
+   },
+   {
+    "name": "Luxembourg",
+    "subtitle": "Luxembourg",
+    "flag": "🇱🇺",
+    "lat": 49.60982,
+    "lon": 6.13268
+   },
+   {
+    "name": "Mauritius",
+    "subtitle": "Port Louis",
+    "flag": "🇲🇺",
+    "lat": -20.16194,
+    "lon": 57.49889
+   },
+   {
+    "name": "Comoros",
+    "subtitle": "Moroni",
+    "flag": "🇰🇲",
+    "lat": -11.70216,
+    "lon": 43.25506
+   },
+   {
+    "name": "Åland Islands",
+    "subtitle": "Mariehamn",
+    "flag": "🇦🇽",
+    "lat": 60.09726,
+    "lon": 19.93481
+   },
+   {
+    "name": "Faroe Islands",
+    "subtitle": "Tórshavn",
+    "flag": "🇫🇴",
+    "lat": 62.00973,
+    "lon": -6.77164
+   },
+   {
+    "name": "Hong Kong",
+    "subtitle": "City of Victoria",
+    "flag": "🇭🇰",
+    "lat": 22.28299,
+    "lon": 114.15846
+   }
+  ]
+ },
+ {
+  "level": 5,
+  "title": "Countries: The Long Tail",
+  "description": "The most obscure countries left.",
+  "pass_avg": 580,
+  "kind": "country",
+  "places": [
+   {
+    "name": "São Tomé and Príncipe",
+    "subtitle": "São Tomé",
+    "flag": "🇸🇹",
+    "lat": 0.33756,
+    "lon": 6.7299
+   },
+   {
+    "name": "Turks and Caicos Islands",
+    "subtitle": "Cockburn Town",
+    "flag": "🇹🇨",
+    "lat": 21.46122,
+    "lon": -71.14188
+   },
+   {
+    "name": "Kiribati",
+    "subtitle": "South Tarawa",
+    "flag": "🇰🇮",
+    "lat": 1.3278,
+    "lon": 172.97696
+   },
+   {
+    "name": "Bahrain",
+    "subtitle": "Manama",
+    "flag": "🇧🇭",
+    "lat": 26.22787,
+    "lon": 50.58565
+   },
+   {
+    "name": "Dominica",
+    "subtitle": "Roseau",
+    "flag": "🇩🇲",
+    "lat": 15.30174,
+    "lon": -61.38808
+   },
+   {
+    "name": "Tonga",
+    "subtitle": "Nuku'alofa",
+    "flag": "🇹🇴",
+    "lat": -21.13683,
+    "lon": -175.20114
+   },
+   {
+    "name": "Singapore",
+    "subtitle": "Singapore",
+    "flag": "🇸🇬",
+    "lat": 1.28967,
+    "lon": 103.85007
+   },
+   {
+    "name": "Micronesia",
+    "subtitle": "Palikir",
+    "flag": "🇫🇲",
+    "lat": 6.92477,
+    "lon": 158.16109
+   },
+   {
+    "name": "Saint Lucia",
+    "subtitle": "Castries",
+    "flag": "🇱🇨",
+    "lat": 13.9957,
+    "lon": -61.00614
+   },
+   {
+    "name": "Isle of Man",
+    "subtitle": "Douglas",
+    "flag": "🇮🇲",
+    "lat": 54.15,
+    "lon": -4.48333
+   },
+   {
+    "name": "Guam",
+    "subtitle": "Hagåtña",
+    "flag": "🇬🇺",
+    "lat": 13.47567,
+    "lon": 144.74886
+   },
+   {
+    "name": "Andorra",
+    "subtitle": "Andorra la Vella",
+    "flag": "🇦🇩",
+    "lat": 42.50779,
+    "lon": 1.52109
+   },
+   {
+    "name": "Northern Mariana Islands",
+    "subtitle": "Saipan",
+    "flag": "🇲🇵",
+    "lat": 15.21233,
+    "lon": 145.7545
+   },
+   {
+    "name": "Palau",
+    "subtitle": "Ngerulmud",
+    "flag": "🇵🇼",
+    "lat": 7.50077,
+    "lon": 134.6238
+   },
+   {
+    "name": "Seychelles",
+    "subtitle": "Victoria",
+    "flag": "🇸🇨",
+    "lat": -4.62001,
+    "lon": 55.45501
+   },
+   {
+    "name": "Curaçao",
+    "subtitle": "Willemstad",
+    "flag": "🇨🇼",
+    "lat": 12.12246,
+    "lon": -68.88641
+   },
+   {
+    "name": "Antigua and Barbuda",
+    "subtitle": "Saint John's",
+    "flag": "🇦🇬",
+    "lat": 17.12096,
+    "lon": -61.84329
+   },
+   {
+    "name": "Barbados",
+    "subtitle": "Bridgetown",
+    "flag": "🇧🇧",
+    "lat": 13.10732,
+    "lon": -59.62021
+   },
+   {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "subtitle": "Jamestown",
+    "flag": "🇸🇭",
+    "lat": -15.92488,
+    "lon": -5.71816
+   },
+   {
+    "name": "Saint Vincent and the Grenadines",
+    "subtitle": "Kingstown",
+    "flag": "🇻🇨",
+    "lat": 13.15527,
+    "lon": -61.22742
+   },
+   {
+    "name": "United States Virgin Islands",
+    "subtitle": "Charlotte Amalie",
+    "flag": "🇻🇮",
+    "lat": 18.3419,
+    "lon": -64.9307
+   },
+   {
+    "name": "Grenada",
+    "subtitle": "St. George's",
+    "flag": "🇬🇩",
+    "lat": 12.05288,
+    "lon": -61.75226
+   },
+   {
+    "name": "Malta",
+    "subtitle": "Valletta",
+    "flag": "🇲🇹",
+    "lat": 35.89968,
+    "lon": 14.5148
+   },
+   {
+    "name": "Maldives",
+    "subtitle": "Malé",
+    "flag": "🇲🇻",
+    "lat": 4.17521,
+    "lon": 73.50916
+   },
+   {
+    "name": "Cayman Islands",
+    "subtitle": "George Town",
+    "flag": "🇰🇾",
+    "lat": 19.2866,
+    "lon": -81.37436
+   },
+   {
+    "name": "Saint Kitts and Nevis",
+    "subtitle": "Basseterre",
+    "flag": "🇰🇳",
+    "lat": 17.2955,
+    "lon": -62.72499
+   },
+   {
+    "name": "Niue",
+    "subtitle": "Alofi",
+    "flag": "🇳🇺",
+    "lat": -19.05294,
+    "lon": -169.91957
+   },
+   {
+    "name": "Saint Pierre and Miquelon",
+    "subtitle": "Saint-Pierre",
+    "flag": "🇵🇲",
+    "lat": 46.77914,
+    "lon": -56.1773
+   },
+   {
+    "name": "Cook Islands",
+    "subtitle": "Avarua",
+    "flag": "🇨🇰",
+    "lat": -21.2075,
+    "lon": -159.77546
+   },
+   {
+    "name": "American Samoa",
+    "subtitle": "Pago Pago",
+    "flag": "🇦🇸",
+    "lat": -14.27806,
+    "lon": -170.7025
+   },
+   {
+    "name": "Marshall Islands",
+    "subtitle": "Majuro",
+    "flag": "🇲🇭",
+    "lat": 7.08971,
+    "lon": 171.38027
+   },
+   {
+    "name": "Aruba",
+    "subtitle": "Oranjestad",
+    "flag": "🇦🇼",
+    "lat": 12.52398,
+    "lon": -70.02703
+   },
+   {
+    "name": "Liechtenstein",
+    "subtitle": "Vaduz",
+    "flag": "🇱🇮",
+    "lat": 47.14151,
+    "lon": 9.52154
+   },
+   {
+    "name": "British Virgin Islands",
+    "subtitle": "Road Town",
+    "flag": "🇻🇬",
+    "lat": 18.42693,
+    "lon": -64.62079
+   },
+   {
+    "name": "Wallis and Futuna",
+    "subtitle": "Mata-Utu",
+    "flag": "🇼🇫",
+    "lat": -13.28163,
+    "lon": -176.17453
+   },
+   {
+    "name": "Jersey",
+    "subtitle": "Saint Helier",
+    "flag": "🇯🇪",
+    "lat": 49.18804,
+    "lon": -2.10491
+   },
+   {
+    "name": "Montserrat",
+    "subtitle": "Plymouth",
+    "flag": "🇲🇸",
+    "lat": 16.70555,
+    "lon": -62.21292
+   },
+   {
+    "name": "Anguilla",
+    "subtitle": "The Valley",
+    "flag": "🇦🇮",
+    "lat": 18.21704,
+    "lon": -63.05783
+   },
+   {
+    "name": "Guernsey",
+    "subtitle": "St. Peter Port",
+    "flag": "🇬🇬",
+    "lat": 49.45981,
+    "lon": -2.53527
+   },
+   {
+    "name": "San Marino",
+    "subtitle": "City of San Marino",
+    "flag": "🇸🇲",
+    "lat": 43.93667,
+    "lon": 12.44639
+   },
+   {
+    "name": "British Indian Ocean Territory",
+    "subtitle": "Diego Garcia",
+    "flag": "🇮🇴",
+    "lat": -7.26229,
+    "lon": 72.37676
+   },
+   {
+    "name": "Bermuda",
+    "subtitle": "Hamilton",
+    "flag": "🇧🇲",
+    "lat": 32.2949,
+    "lon": -64.78303
+   },
+   {
+    "name": "Saint Martin",
+    "subtitle": "Marigot",
+    "flag": "🇲🇫",
+    "lat": 18.06819,
+    "lon": -63.08302
+   },
+   {
+    "name": "Pitcairn Islands",
+    "subtitle": "Adamstown",
+    "flag": "🇵🇳",
+    "lat": -25.06597,
+    "lon": -130.10147
+   },
+   {
+    "name": "Norfolk Island",
+    "subtitle": "Kingston",
+    "flag": "🇳🇫",
+    "lat": -29.05459,
+    "lon": 167.96628
+   },
+   {
+    "name": "Sint Maarten",
+    "subtitle": "Philipsburg",
+    "flag": "🇸🇽",
+    "lat": 18.026,
+    "lon": -63.04582
+   },
+   {
+    "name": "Saint Barthélemy",
+    "subtitle": "Gustavia",
+    "flag": "🇧🇱",
+    "lat": 17.89618,
+    "lon": -62.84978
+   },
+   {
+    "name": "Nauru",
+    "subtitle": "Yaren",
+    "flag": "🇳🇷",
+    "lat": -0.55085,
+    "lon": 166.9252
+   },
+   {
+    "name": "Monaco",
+    "subtitle": "Monaco",
+    "flag": "🇲🇨",
+    "lat": 43.73718,
+    "lon": 7.42145
+   },
+   {
+    "name": "Vatican City",
+    "subtitle": "Vatican City",
+    "flag": "🇻🇦",
+    "lat": 41.90268,
+    "lon": 12.45414
+   }
+  ]
+ },
+ {
+  "level": 6,
+  "title": "Cities: World Capitals & Megacities",
+  "description": "The biggest capitals and cities on Earth.",
+  "pass_avg": 600,
+  "kind": "city",
+  "places": [
+   {
+    "name": "Shanghai",
+    "subtitle": "China",
+    "lat": 31.22222,
+    "lon": 121.45806
+   },
+   {
+    "name": "Beijing",
+    "subtitle": "China",
+    "lat": 39.9075,
+    "lon": 116.39723
+   },
+   {
+    "name": "Shenzhen",
+    "subtitle": "China",
+    "lat": 22.54554,
+    "lon": 114.0683
+   },
+   {
+    "name": "Guangzhou",
+    "subtitle": "China",
+    "lat": 23.11667,
+    "lon": 113.25
+   },
+   {
+    "name": "Kinshasa",
+    "subtitle": "DR Congo",
+    "lat": -4.32758,
+    "lon": 15.31357
+   },
+   {
+    "name": "Istanbul",
+    "subtitle": "Türkiye",
+    "lat": 41.01384,
+    "lon": 28.94966
+   },
+   {
+    "name": "Lagos",
+    "subtitle": "Nigeria",
+    "lat": 6.45407,
+    "lon": 3.39467
+   },
+   {
+    "name": "Ho Chi Minh City",
+    "subtitle": "Vietnam",
+    "lat": 10.82302,
+    "lon": 106.62965
+   },
+   {
+    "name": "Chengdu",
+    "subtitle": "China",
+    "lat": 30.66667,
+    "lon": 104.06667
+   },
+   {
+    "name": "Lahore",
+    "subtitle": "Pakistan",
+    "lat": 31.558,
+    "lon": 74.35071
+   },
+   {
+    "name": "Mumbai",
+    "subtitle": "India",
+    "lat": 19.07283,
+    "lon": 72.88261
+   },
+   {
+    "name": "São Paulo",
+    "subtitle": "Brazil",
+    "lat": -23.5475,
+    "lon": -46.63611
+   },
+   {
+    "name": "Mexico City",
+    "subtitle": "Mexico",
+    "lat": 19.42847,
+    "lon": -99.12766
+   },
+   {
+    "name": "Karachi",
+    "subtitle": "Pakistan",
+    "lat": 24.8608,
+    "lon": 67.0104
+   },
+   {
+    "name": "Tianjin",
+    "subtitle": "China",
+    "lat": 39.14222,
+    "lon": 117.17667
+   },
+   {
+    "name": "Delhi",
+    "subtitle": "India",
+    "lat": 28.65195,
+    "lon": 77.23149
+   },
+   {
+    "name": "Wuhan",
+    "subtitle": "China",
+    "lat": 30.58333,
+    "lon": 114.26667
+   },
+   {
+    "name": "Moscow",
+    "subtitle": "Russia",
+    "lat": 55.75204,
+    "lon": 37.61781
+   },
+   {
+    "name": "Dhaka",
+    "subtitle": "Bangladesh",
+    "lat": 23.7104,
+    "lon": 90.40744
+   },
+   {
+    "name": "Seoul",
+    "subtitle": "South Korea",
+    "lat": 37.566,
+    "lon": 126.9784
+   },
+   {
+    "name": "Tokyo",
+    "subtitle": "Japan",
+    "lat": 35.6895,
+    "lon": 139.69171
+   },
+   {
+    "name": "Dongguan",
+    "subtitle": "China",
+    "lat": 23.01797,
+    "lon": 113.74866
+   },
+   {
+    "name": "Cairo",
+    "subtitle": "Egypt",
+    "lat": 30.06263,
+    "lon": 31.24967
+   },
+   {
+    "name": "Xi’an",
+    "subtitle": "China",
+    "lat": 34.25833,
+    "lon": 108.92861
+   },
+   {
+    "name": "Johannesburg",
+    "subtitle": "South Africa",
+    "lat": -26.20227,
+    "lon": 28.04363
+   },
+   {
+    "name": "London",
+    "subtitle": "United Kingdom",
+    "lat": 51.50853,
+    "lon": -0.12574
+   },
+   {
+    "name": "New York City",
+    "subtitle": "United States",
+    "lat": 40.71427,
+    "lon": -74.00597
+   },
+   {
+    "name": "Jakarta",
+    "subtitle": "Indonesia",
+    "lat": -6.21462,
+    "lon": 106.84513
+   },
+   {
+    "name": "Bengaluru",
+    "subtitle": "India",
+    "lat": 12.97194,
+    "lon": 77.59369
+   },
+   {
+    "name": "Hanoi",
+    "subtitle": "Vietnam",
+    "lat": 21.0245,
+    "lon": 105.84117
+   },
+   {
+    "name": "Taipei",
+    "subtitle": "Taiwan",
+    "lat": 25.05306,
+    "lon": 121.52639
+   },
+   {
+    "name": "Lima",
+    "subtitle": "Peru",
+    "lat": -12.04318,
+    "lon": -77.02824
+   },
+   {
+    "name": "Bogotá",
+    "subtitle": "Colombia",
+    "lat": 4.60971,
+    "lon": -74.08175
+   },
+   {
+    "name": "Hong Kong",
+    "subtitle": "Hong Kong",
+    "lat": 22.27832,
+    "lon": 114.17469
+   },
+   {
+    "name": "Baghdad",
+    "subtitle": "Iraq",
+    "lat": 33.34058,
+    "lon": 44.40088
+   },
+   {
+    "name": "Tehran",
+    "subtitle": "Iran",
+    "lat": 35.69439,
+    "lon": 51.42151
+   },
+   {
+    "name": "Hyderabad",
+    "subtitle": "India",
+    "lat": 17.38405,
+    "lon": 78.45636
+   },
+   {
+    "name": "Rio de Janeiro",
+    "subtitle": "Brazil",
+    "lat": -22.90642,
+    "lon": -43.18223
+   },
+   {
+    "name": "Ahmedabad",
+    "subtitle": "India",
+    "lat": 23.02579,
+    "lon": 72.58727
+   },
+   {
+    "name": "Abidjan",
+    "subtitle": "Ivory Coast",
+    "lat": 5.35444,
+    "lon": -4.00167
+   },
+   {
+    "name": "Sydney",
+    "subtitle": "Australia",
+    "lat": -33.86785,
+    "lon": 151.20732
+   },
+   {
+    "name": "Singapore",
+    "subtitle": "Singapore",
+    "lat": 1.28967,
+    "lon": 103.85007
+   },
+   {
+    "name": "Melbourne",
+    "subtitle": "Australia",
+    "lat": -37.814,
+    "lon": 144.96332
+   },
+   {
+    "name": "Dar es Salaam",
+    "subtitle": "Tanzania",
+    "lat": -6.82349,
+    "lon": 39.26951
+   },
+   {
+    "name": "Saint Petersburg",
+    "subtitle": "Russia",
+    "lat": 59.93863,
+    "lon": 30.31413
+   },
+   {
+    "name": "Alexandria",
+    "subtitle": "Egypt",
+    "lat": 31.20176,
+    "lon": 29.91582
+   },
+   {
+    "name": "Bangkok",
+    "subtitle": "Thailand",
+    "lat": 13.75398,
+    "lon": 100.50144
+   },
+   {
+    "name": "Kano",
+    "subtitle": "Nigeria",
+    "lat": 12.00012,
+    "lon": 8.51672
+   },
+   {
+    "name": "Santiago",
+    "subtitle": "Chile",
+    "lat": -33.45694,
+    "lon": -70.64827
+   },
+   {
+    "name": "Cape Town",
+    "subtitle": "South Africa",
+    "lat": -33.92584,
+    "lon": 18.42322
+   },
+   {
+    "name": "Peshawar",
+    "subtitle": "Pakistan",
+    "lat": 34.008,
+    "lon": 71.57849
+   },
+   {
+    "name": "Jeddah",
+    "subtitle": "Saudi Arabia",
+    "lat": 21.49012,
+    "lon": 39.18624
+   },
+   {
+    "name": "Chennai",
+    "subtitle": "India",
+    "lat": 13.08784,
+    "lon": 80.27847
+   },
+   {
+    "name": "Kolkata",
+    "subtitle": "India",
+    "lat": 22.56263,
+    "lon": 88.36304
+   },
+   {
+    "name": "Surat",
+    "subtitle": "India",
+    "lat": 21.19594,
+    "lon": 72.83023
+   },
+   {
+    "name": "Yangon",
+    "subtitle": "Myanmar",
+    "lat": 16.80528,
+    "lon": 96.15611
+   },
+   {
+    "name": "Kabul",
+    "subtitle": "Afghanistan",
+    "lat": 34.52813,
+    "lon": 69.17233
+   },
+   {
+    "name": "Nairobi",
+    "subtitle": "Kenya",
+    "lat": -1.28333,
+    "lon": 36.81667
+   },
+   {
+    "name": "Giza",
+    "subtitle": "Egypt",
+    "lat": 30.00944,
+    "lon": 31.20861
+   },
+   {
+    "name": "Bamako",
+    "subtitle": "Mali",
+    "lat": 12.60915,
+    "lon": -7.97522
+   },
+   {
+    "name": "Riyadh",
+    "subtitle": "Saudi Arabia",
+    "lat": 24.68773,
+    "lon": 46.72185
+   },
+   {
+    "name": "New Taipei City",
+    "subtitle": "Taiwan",
+    "lat": 25.06199,
+    "lon": 121.45703
+   },
+   {
+    "name": "New Territories",
+    "subtitle": "Hong Kong",
+    "lat": 22.42441,
+    "lon": 114.11095
+   },
+   {
+    "name": "Chattogram",
+    "subtitle": "Bangladesh",
+    "lat": 22.3384,
+    "lon": 91.83168
+   },
+   {
+    "name": "Addis Ababa",
+    "subtitle": "Ethiopia",
+    "lat": 9.02497,
+    "lon": 38.74689
+   },
+   {
+    "name": "Los Angeles",
+    "subtitle": "United States",
+    "lat": 34.05223,
+    "lon": -118.24368
+   },
+   {
+    "name": "Faisalabad",
+    "subtitle": "Pakistan",
+    "lat": 31.41554,
+    "lon": 73.08969
+   },
+   {
+    "name": "Dubai",
+    "subtitle": "United Arab Emirates",
+    "lat": 25.07725,
+    "lon": 55.30927
+   },
+   {
+    "name": "Yokohama",
+    "subtitle": "Japan",
+    "lat": 35.43333,
+    "lon": 139.65
+   },
+   {
+    "name": "Casablanca",
+    "subtitle": "Morocco",
+    "lat": 33.58831,
+    "lon": -7.61138
+   },
+   {
+    "name": "Ibadan",
+    "subtitle": "Nigeria",
+    "lat": 7.37756,
+    "lon": 3.90591
+   },
+   {
+    "name": "Ankara",
+    "subtitle": "Türkiye",
+    "lat": 39.91987,
+    "lon": 32.85427
+   },
+   {
+    "name": "Berlin",
+    "subtitle": "Germany",
+    "lat": 52.52437,
+    "lon": 13.41053
+   },
+   {
+    "name": "Rawalpindi",
+    "subtitle": "Pakistan",
+    "lat": 33.59733,
+    "lon": 73.0479
+   },
+   {
+    "name": "Durban",
+    "subtitle": "South Africa",
+    "lat": -29.8579,
+    "lon": 31.0292
+   },
+   {
+    "name": "Busan",
+    "subtitle": "South Korea",
+    "lat": 35.10168,
+    "lon": 129.03004
+   },
+   {
+    "name": "Madrid",
+    "subtitle": "Spain",
+    "lat": 40.4165,
+    "lon": -3.70256
+   },
+   {
+    "name": "Pyongyang",
+    "subtitle": "North Korea",
+    "lat": 39.03385,
+    "lon": 125.75432
+   },
+   {
+    "name": "Bursa",
+    "subtitle": "Türkiye",
+    "lat": 40.19559,
+    "lon": 29.06013
+   },
+   {
+    "name": "Quezon City",
+    "subtitle": "Philippines",
+    "lat": 14.6488,
+    "lon": 121.0509
+   },
+   {
+    "name": "Surabaya",
+    "subtitle": "Indonesia",
+    "lat": -7.24917,
+    "lon": 112.75083
+   },
+   {
+    "name": "Incheon",
+    "subtitle": "South Korea",
+    "lat": 37.45646,
+    "lon": 126.70515
+   },
+   {
+    "name": "Caracas",
+    "subtitle": "Venezuela",
+    "lat": 10.48801,
+    "lon": -66.87919
+   },
+   {
+    "name": "Kyiv",
+    "subtitle": "Ukraine",
+    "lat": 50.45466,
+    "lon": 30.5238
+   },
+   {
+    "name": "İzmir",
+    "subtitle": "Türkiye",
+    "lat": 38.41273,
+    "lon": 27.13838
+   },
+   {
+    "name": "Buenos Aires",
+    "subtitle": "Argentina",
+    "lat": -34.61315,
+    "lon": -58.37723
+   },
+   {
+    "name": "Taichung",
+    "subtitle": "Taiwan",
+    "lat": 24.1469,
+    "lon": 120.6839
+   },
+   {
+    "name": "Toronto",
+    "subtitle": "Canada",
+    "lat": 43.70643,
+    "lon": -79.39864
+   },
+   {
+    "name": "Quito",
+    "subtitle": "Ecuador",
+    "lat": -0.22985,
+    "lon": -78.52495
+   },
+   {
+    "name": "Brisbane",
+    "subtitle": "Australia",
+    "lat": -27.46794,
+    "lon": 153.02809
+   },
+   {
+    "name": "Luanda",
+    "subtitle": "Angola",
+    "lat": -8.83682,
+    "lon": 13.23432
+   },
+   {
+    "name": "Osaka",
+    "subtitle": "Japan",
+    "lat": 34.69379,
+    "lon": 135.50107
+   },
+   {
+    "name": "Kaohsiung",
+    "subtitle": "Taiwan",
+    "lat": 22.61626,
+    "lon": 120.31333
+   },
+   {
+    "name": "Brooklyn",
+    "subtitle": "United States",
+    "lat": 40.6501,
+    "lon": -73.94958
+   },
+   {
+    "name": "Guayaquil",
+    "subtitle": "Ecuador",
+    "lat": -2.19616,
+    "lon": -79.88621
+   },
+   {
+    "name": "Belo Horizonte",
+    "subtitle": "Brazil",
+    "lat": -19.92083,
+    "lon": -43.93778
+   },
+   {
+    "name": "Salvador",
+    "subtitle": "Brazil",
+    "lat": -12.97563,
+    "lon": -38.49096
+   },
+   {
+    "name": "Abuja",
+    "subtitle": "Nigeria",
+    "lat": 9.05785,
+    "lon": 7.49508
+   },
+   {
+    "name": "Gazipur",
+    "subtitle": "Bangladesh",
+    "lat": 23.99844,
+    "lon": 90.42234
+   },
+   {
+    "name": "Chicago",
+    "subtitle": "United States",
+    "lat": 41.85003,
+    "lon": -87.65005
+   },
+   {
+    "name": "Bekasi",
+    "subtitle": "Indonesia",
+    "lat": -6.2349,
+    "lon": 106.9896
+   },
+   {
+    "name": "Dakar",
+    "subtitle": "Senegal",
+    "lat": 14.6937,
+    "lon": -17.44406
+   },
+   {
+    "name": "Haiphong",
+    "subtitle": "Vietnam",
+    "lat": 20.86481,
+    "lon": 106.68345
+   },
+   {
+    "name": "Mogadishu",
+    "subtitle": "Somalia",
+    "lat": 2.03711,
+    "lon": 45.34375
+   },
+   {
+    "name": "Kumasi",
+    "subtitle": "Ghana",
+    "lat": 6.68848,
+    "lon": -1.62443
+   },
+   {
+    "name": "Bandung",
+    "subtitle": "Indonesia",
+    "lat": -6.92222,
+    "lon": 107.60694
+   },
+   {
+    "name": "Gujranwala",
+    "subtitle": "Pakistan",
+    "lat": 32.15567,
+    "lon": 74.18705
+   },
+   {
+    "name": "Medan",
+    "subtitle": "Indonesia",
+    "lat": 3.58333,
+    "lon": 98.66667
+   },
+   {
+    "name": "Ouagadougou",
+    "subtitle": "Burkina Faso",
+    "lat": 12.36566,
+    "lon": -1.53388
+   },
+   {
+    "name": "Fortaleza",
+    "subtitle": "Brazil",
+    "lat": -3.71722,
+    "lon": -38.54306
+   },
+   {
+    "name": "Cali",
+    "subtitle": "Colombia",
+    "lat": 3.43054,
+    "lon": -76.5199
+   },
+   {
+    "name": "Perth",
+    "subtitle": "Australia",
+    "lat": -31.95224,
+    "lon": 115.8614
+   },
+   {
+    "name": "Daegu",
+    "subtitle": "South Korea",
+    "lat": 35.87028,
+    "lon": 128.59111
+   },
+   {
+    "name": "Algiers",
+    "subtitle": "Algeria",
+    "lat": 36.73225,
+    "lon": 3.08746
+   },
+   {
+    "name": "Baku",
+    "subtitle": "Azerbaijan",
+    "lat": 40.37767,
+    "lon": 49.89201
+   },
+   {
+    "name": "Nagoya",
+    "subtitle": "Japan",
+    "lat": 35.18147,
+    "lon": 136.90641
+   },
+   {
+    "name": "Rome",
+    "subtitle": "Italy",
+    "lat": 41.89193,
+    "lon": 12.51133
+   },
+   {
+    "name": "Queens",
+    "subtitle": "United States",
+    "lat": 40.68149,
+    "lon": -73.83652
+   },
+   {
+    "name": "Houston",
+    "subtitle": "United States",
+    "lat": 29.76328,
+    "lon": -95.36327
+   },
+   {
+    "name": "Mashhad",
+    "subtitle": "Iran",
+    "lat": 36.29807,
+    "lon": 59.60567
+   },
+   {
+    "name": "Kowloon",
+    "subtitle": "Hong Kong",
+    "lat": 22.31667,
+    "lon": 114.18333
+   },
+   {
+    "name": "Gaziantep",
+    "subtitle": "Türkiye",
+    "lat": 37.05944,
+    "lon": 37.3825
+   },
+   {
+    "name": "Lubumbashi",
+    "subtitle": "DR Congo",
+    "lat": -11.66089,
+    "lon": 27.47938
+   },
+   {
+    "name": "Manaus",
+    "subtitle": "Brazil",
+    "lat": -3.10194,
+    "lon": -60.025
+   },
+   {
+    "name": "Lusaka",
+    "subtitle": "Zambia",
+    "lat": -15.40669,
+    "lon": 28.28713
+   },
+   {
+    "name": "Brasília",
+    "subtitle": "Brazil",
+    "lat": -15.77972,
+    "lon": -47.92972
+   },
+   {
+    "name": "Santo Domingo",
+    "subtitle": "Dominican Republic",
+    "lat": 18.47186,
+    "lon": -69.89232
+   },
+   {
+    "name": "Lomé",
+    "subtitle": "Togo",
+    "lat": 6.12874,
+    "lon": 1.22154
+   },
+   {
+    "name": "Multan",
+    "subtitle": "Pakistan",
+    "lat": 30.19679,
+    "lon": 71.47824
+   },
+   {
+    "name": "Havana",
+    "subtitle": "Cuba",
+    "lat": 23.13302,
+    "lon": -82.38304
+   },
+   {
+    "name": "Depok",
+    "subtitle": "Indonesia",
+    "lat": -6.4,
+    "lon": 106.81861
+   },
+   {
+    "name": "Paris",
+    "subtitle": "France",
+    "lat": 48.85341,
+    "lon": 2.3488
+   },
+   {
+    "name": "Port Harcourt",
+    "subtitle": "Nigeria",
+    "lat": 4.77742,
+    "lon": 7.0134
+   },
+   {
+    "name": "Pretoria",
+    "subtitle": "South Africa",
+    "lat": -25.74486,
+    "lon": 28.18783
+   },
+   {
+    "name": "Córdoba",
+    "subtitle": "Argentina",
+    "lat": -31.40648,
+    "lon": -64.18853
+   },
+   {
+    "name": "Mbuji-Mayi",
+    "subtitle": "DR Congo",
+    "lat": -6.13603,
+    "lon": 23.58979
+   },
+   {
+    "name": "Aleppo",
+    "subtitle": "Syria",
+    "lat": 36.20124,
+    "lon": 37.16117
+   },
+   {
+    "name": "Al Mawşil al Jadīdah",
+    "subtitle": "Iraq",
+    "lat": 36.33271,
+    "lon": 43.10555
+   },
+   {
+    "name": "Al Başrah al Qadīmah",
+    "subtitle": "Iraq",
+    "lat": 30.50316,
+    "lon": 47.81507
+   },
+   {
+    "name": "La Paz",
+    "subtitle": "Bolivia",
+    "lat": -16.5,
+    "lon": -68.15
+   },
+   {
+    "name": "Medellín",
+    "subtitle": "Colombia",
+    "lat": 6.245,
+    "lon": -75.57151
+   },
+   {
+    "name": "Brazzaville",
+    "subtitle": "Republic of the Congo",
+    "lat": -4.26613,
+    "lon": 15.28318
+   },
+   {
+    "name": "Tashkent",
+    "subtitle": "Uzbekistan",
+    "lat": 41.26465,
+    "lon": 69.21627
+   },
+   {
+    "name": "Almaty",
+    "subtitle": "Kazakhstan",
+    "lat": 43.25249,
+    "lon": 76.9115
+   },
+   {
+    "name": "Khartoum",
+    "subtitle": "Sudan",
+    "lat": 15.55177,
+    "lon": 32.53241
+   },
+   {
+    "name": "Hamburg",
+    "subtitle": "Germany",
+    "lat": 53.55073,
+    "lon": 9.99302
+   },
+   {
+    "name": "Sapporo",
+    "subtitle": "Japan",
+    "lat": 43.06667,
+    "lon": 141.35
+   },
+   {
+    "name": "Accra",
+    "subtitle": "Ghana",
+    "lat": 5.55602,
+    "lon": -0.1969
+   },
+   {
+    "name": "Curitiba",
+    "subtitle": "Brazil",
+    "lat": -25.42778,
+    "lon": -49.27306
+   },
+   {
+    "name": "Sana'a",
+    "subtitle": "Yemen",
+    "lat": 15.35452,
+    "lon": 44.20646
+   },
+   {
+    "name": "Conakry",
+    "subtitle": "Guinea",
+    "lat": 9.53795,
+    "lon": -13.67729
+   }
+  ]
+ },
+ {
+  "level": 7,
+  "title": "Cities: Major Places",
+  "description": "Large capitals and well-known cities.",
+  "pass_avg": 620,
+  "kind": "city",
+  "places": [
+   {
+    "name": "Tangerang",
+    "subtitle": "Indonesia",
+    "lat": -6.17806,
+    "lon": 106.63
+   },
+   {
+    "name": "Tijuana",
+    "subtitle": "Mexico",
+    "lat": 32.5027,
+    "lon": -117.00371
+   },
+   {
+    "name": "Hyderabad",
+    "subtitle": "Pakistan",
+    "lat": 25.39689,
+    "lon": 68.37718
+   },
+   {
+    "name": "Beirut",
+    "subtitle": "Lebanon",
+    "lat": 33.89332,
+    "lon": 35.50157
+   },
+   {
+    "name": "Bucharest",
+    "subtitle": "Romania",
+    "lat": 44.43225,
+    "lon": 26.10626
+   },
+   {
+    "name": "Camayenne",
+    "subtitle": "Guinea",
+    "lat": 9.535,
+    "lon": -13.68778
+   },
+   {
+    "name": "Kakamega",
+    "subtitle": "Kenya",
+    "lat": 0.28422,
+    "lon": 34.75229
+   },
+   {
+    "name": "Tainan",
+    "subtitle": "Taiwan",
+    "lat": 22.99083,
+    "lon": 120.21333
+   },
+   {
+    "name": "Kaduna",
+    "subtitle": "Nigeria",
+    "lat": 10.52641,
+    "lon": 7.43879
+   },
+   {
+    "name": "Omdurman",
+    "subtitle": "Sudan",
+    "lat": 15.64453,
+    "lon": 32.47773
+   },
+   {
+    "name": "Davao",
+    "subtitle": "Philippines",
+    "lat": 7.07306,
+    "lon": 125.61278
+   },
+   {
+    "name": "Iztapalapa",
+    "subtitle": "Mexico",
+    "lat": 19.35529,
+    "lon": -99.06224
+   },
+   {
+    "name": "Diyarbakır",
+    "subtitle": "Türkiye",
+    "lat": 37.91363,
+    "lon": 40.21721
+   },
+   {
+    "name": "Santa Cruz de la Sierra",
+    "subtitle": "Bolivia",
+    "lat": -17.78629,
+    "lon": -63.18117
+   },
+   {
+    "name": "Adana",
+    "subtitle": "Türkiye",
+    "lat": 36.98615,
+    "lon": 35.32531
+   },
+   {
+    "name": "Abu Dhabi",
+    "subtitle": "United Arab Emirates",
+    "lat": 24.45118,
+    "lon": 54.39696
+   },
+   {
+    "name": "Palembang",
+    "subtitle": "Indonesia",
+    "lat": -2.91673,
+    "lon": 104.7458
+   },
+   {
+    "name": "Sharjah",
+    "subtitle": "United Arab Emirates",
+    "lat": 25.3342,
+    "lon": 55.41221
+   },
+   {
+    "name": "Benin City",
+    "subtitle": "Nigeria",
+    "lat": 6.33815,
+    "lon": 5.62575
+   },
+   {
+    "name": "Montréal",
+    "subtitle": "Canada",
+    "lat": 45.50884,
+    "lon": -73.58781
+   },
+   {
+    "name": "Maracaibo",
+    "subtitle": "Venezuela",
+    "lat": 10.64232,
+    "lon": -71.61089
+   },
+   {
+    "name": "Minsk",
+    "subtitle": "Belarus",
+    "lat": 53.90019,
+    "lon": 27.56653
+   },
+   {
+    "name": "Budapest",
+    "subtitle": "Hungary",
+    "lat": 47.49835,
+    "lon": 19.04045
+   },
+   {
+    "name": "Caloocan",
+    "subtitle": "Philippines",
+    "lat": 14.64953,
+    "lon": 120.96788
+   },
+   {
+    "name": "Warsaw",
+    "subtitle": "Poland",
+    "lat": 52.22977,
+    "lon": 21.01178
+   },
+   {
+    "name": "Soweto",
+    "subtitle": "South Africa",
+    "lat": -26.26781,
+    "lon": 27.85849
+   },
+   {
+    "name": "Semarang",
+    "subtitle": "Indonesia",
+    "lat": -6.99306,
+    "lon": 110.42083
+   },
+   {
+    "name": "Puebla",
+    "subtitle": "Mexico",
+    "lat": 19.04778,
+    "lon": -98.20723
+   },
+   {
+    "name": "Vienna",
+    "subtitle": "Austria",
+    "lat": 48.20849,
+    "lon": 16.37208
+   },
+   {
+    "name": "Barcelona",
+    "subtitle": "Spain",
+    "lat": 41.38879,
+    "lon": 2.15899
+   },
+   {
+    "name": "Mosul",
+    "subtitle": "Iraq",
+    "lat": 36.335,
+    "lon": 43.11889
+   },
+   {
+    "name": "Kampala",
+    "subtitle": "Uganda",
+    "lat": 0.31628,
+    "lon": 32.58219
+   },
+   {
+    "name": "Rabat",
+    "subtitle": "Morocco",
+    "lat": 34.01325,
+    "lon": -6.83255
+   },
+   {
+    "name": "Recife",
+    "subtitle": "Brazil",
+    "lat": -8.05389,
+    "lon": -34.88111
+   },
+   {
+    "name": "Phoenix",
+    "subtitle": "United States",
+    "lat": 33.44838,
+    "lon": -112.07404
+   },
+   {
+    "name": "Ecatepec de Morelos",
+    "subtitle": "Mexico",
+    "lat": 19.60492,
+    "lon": -99.06064
+   },
+   {
+    "name": "Valencia",
+    "subtitle": "Venezuela",
+    "lat": 10.16153,
+    "lon": -68.00044
+   },
+   {
+    "name": "Novosibirsk",
+    "subtitle": "Russia",
+    "lat": 55.02259,
+    "lon": 82.93175
+   },
+   {
+    "name": "Erbil",
+    "subtitle": "Iraq",
+    "lat": 36.19117,
+    "lon": 44.00943
+   },
+   {
+    "name": "Fukuoka",
+    "subtitle": "Japan",
+    "lat": 33.6,
+    "lon": 130.41667
+   },
+   {
+    "name": "Manila",
+    "subtitle": "Philippines",
+    "lat": 14.6042,
+    "lon": 120.9822
+   },
+   {
+    "name": "Santiago de Querétaro",
+    "subtitle": "Mexico",
+    "lat": 20.58806,
+    "lon": -100.38806
+   },
+   {
+    "name": "León de los Aldama",
+    "subtitle": "Mexico",
+    "lat": 21.12183,
+    "lon": -101.68253
+   },
+   {
+    "name": "Makkah",
+    "subtitle": "Saudi Arabia",
+    "lat": 21.42664,
+    "lon": 39.82563
+   },
+   {
+    "name": "Philadelphia",
+    "subtitle": "United States",
+    "lat": 39.95238,
+    "lon": -75.16362
+   },
+   {
+    "name": "Phnom Penh",
+    "subtitle": "Cambodia",
+    "lat": 11.56245,
+    "lon": 104.91601
+   },
+   {
+    "name": "Damascus",
+    "subtitle": "Syria",
+    "lat": 33.5102,
+    "lon": 36.29128
+   },
+   {
+    "name": "Onitsha",
+    "subtitle": "Nigeria",
+    "lat": 6.14978,
+    "lon": 6.78569
+   },
+   {
+    "name": "Auckland",
+    "subtitle": "New Zealand",
+    "lat": -36.84853,
+    "lon": 174.76349
+   },
+   {
+    "name": "Isfahan",
+    "subtitle": "Iran",
+    "lat": 32.65246,
+    "lon": 51.67462
+   },
+   {
+    "name": "Astana",
+    "subtitle": "Kazakhstan",
+    "lat": 51.1801,
+    "lon": 71.44598
+   },
+   {
+    "name": "Harare",
+    "subtitle": "Zimbabwe",
+    "lat": -17.82772,
+    "lon": 31.05337
+   },
+   {
+    "name": "Monrovia",
+    "subtitle": "Liberia",
+    "lat": 6.30054,
+    "lon": -10.7969
+   },
+   {
+    "name": "Kawasaki",
+    "subtitle": "Japan",
+    "lat": 35.52056,
+    "lon": 139.71722
+   },
+   {
+    "name": "Kobe",
+    "subtitle": "Japan",
+    "lat": 34.6913,
+    "lon": 135.183
+   },
+   {
+    "name": "Stockholm",
+    "subtitle": "Sweden",
+    "lat": 59.32938,
+    "lon": 18.06871
+   },
+   {
+    "name": "Ciudad Juárez",
+    "subtitle": "Mexico",
+    "lat": 31.72024,
+    "lon": -106.46084
+   },
+   {
+    "name": "Cần Thơ",
+    "subtitle": "Vietnam",
+    "lat": 10.03711,
+    "lon": 105.78825
+   },
+   {
+    "name": "Munich",
+    "subtitle": "Germany",
+    "lat": 48.13743,
+    "lon": 11.57549
+   },
+   {
+    "name": "Khulna",
+    "subtitle": "Bangladesh",
+    "lat": 22.80979,
+    "lon": 89.56439
+   },
+   {
+    "name": "Yekaterinburg",
+    "subtitle": "Russia",
+    "lat": 56.85733,
+    "lon": 60.61529
+   },
+   {
+    "name": "Asunción",
+    "subtitle": "Paraguay",
+    "lat": -25.28646,
+    "lon": -57.647
+   },
+   {
+    "name": "Zapopan",
+    "subtitle": "Mexico",
+    "lat": 20.72111,
+    "lon": -103.38742
+   },
+   {
+    "name": "Adelaide",
+    "subtitle": "Australia",
+    "lat": -34.92866,
+    "lon": 138.59863
+   },
+   {
+    "name": "Kyoto",
+    "subtitle": "Japan",
+    "lat": 35.02107,
+    "lon": 135.75385
+   },
+   {
+    "name": "Kuala Lumpur",
+    "subtitle": "Malaysia",
+    "lat": 3.1412,
+    "lon": 101.68653
+   },
+   {
+    "name": "Kayseri",
+    "subtitle": "Türkiye",
+    "lat": 38.73222,
+    "lon": 35.48528
+   },
+   {
+    "name": "Karaj",
+    "subtitle": "Iran",
+    "lat": 35.83266,
+    "lon": 50.99155
+   },
+   {
+    "name": "Kathmandu",
+    "subtitle": "Nepal",
+    "lat": 27.70169,
+    "lon": 85.3206
+   },
+   {
+    "name": "Daejeon",
+    "subtitle": "South Korea",
+    "lat": 36.34913,
+    "lon": 127.38493
+   },
+   {
+    "name": "Konya",
+    "subtitle": "Türkiye",
+    "lat": 37.87135,
+    "lon": 32.48464
+   },
+   {
+    "name": "Tabriz",
+    "subtitle": "Iran",
+    "lat": 38.08,
+    "lon": 46.2919
+   },
+   {
+    "name": "Kharkiv",
+    "subtitle": "Ukraine",
+    "lat": 49.98177,
+    "lon": 36.25475
+   },
+   {
+    "name": "Gwangju",
+    "subtitle": "South Korea",
+    "lat": 35.15472,
+    "lon": 126.91556
+   },
+   {
+    "name": "Huế",
+    "subtitle": "Vietnam",
+    "lat": 16.4619,
+    "lon": 107.59546
+   },
+   {
+    "name": "Milan",
+    "subtitle": "Italy",
+    "lat": 45.46427,
+    "lon": 9.18951
+   },
+   {
+    "name": "N'Djamena",
+    "subtitle": "Chad",
+    "lat": 12.10672,
+    "lon": 15.0444
+   },
+   {
+    "name": "Antananarivo",
+    "subtitle": "Madagascar",
+    "lat": -18.91368,
+    "lon": 47.53613
+   },
+   {
+    "name": "Abobo",
+    "subtitle": "Ivory Coast",
+    "lat": 5.41613,
+    "lon": -4.0159
+   },
+   {
+    "name": "Douala",
+    "subtitle": "Cameroon",
+    "lat": 4.04827,
+    "lon": 9.70428
+   },
+   {
+    "name": "Basrah",
+    "subtitle": "Iraq",
+    "lat": 30.50852,
+    "lon": 47.7804
+   },
+   {
+    "name": "Niamey",
+    "subtitle": "Niger",
+    "lat": 13.51366,
+    "lon": 2.1098
+   },
+   {
+    "name": "Taguig",
+    "subtitle": "Philippines",
+    "lat": 14.5243,
+    "lon": 121.0792
+   },
+   {
+    "name": "Calgary",
+    "subtitle": "Canada",
+    "lat": 51.05011,
+    "lon": -114.08529
+   },
+   {
+    "name": "Tripoli",
+    "subtitle": "Libya",
+    "lat": 32.88743,
+    "lon": 13.18733
+   },
+   {
+    "name": "Madinah",
+    "subtitle": "Saudi Arabia",
+    "lat": 24.46861,
+    "lon": 39.61417
+   },
+   {
+    "name": "Yaoundé",
+    "subtitle": "Cameroon",
+    "lat": 3.86667,
+    "lon": 11.51667
+   },
+   {
+    "name": "Da Nang",
+    "subtitle": "Vietnam",
+    "lat": 16.06778,
+    "lon": 108.22083
+   },
+   {
+    "name": "Amman",
+    "subtitle": "Jordan",
+    "lat": 31.95522,
+    "lon": 35.94503
+   },
+   {
+    "name": "Budta",
+    "subtitle": "Philippines",
+    "lat": 7.20417,
+    "lon": 124.43972
+   },
+   {
+    "name": "Belgrade",
+    "subtitle": "Serbia",
+    "lat": 44.80401,
+    "lon": 20.46513
+   },
+   {
+    "name": "Biên Hòa",
+    "subtitle": "Vietnam",
+    "lat": 10.94469,
+    "lon": 106.82432
+   },
+   {
+    "name": "Montevideo",
+    "subtitle": "Uruguay",
+    "lat": -34.90328,
+    "lon": -56.18816
+   },
+   {
+    "name": "Nizhniy Novgorod",
+    "subtitle": "Russia",
+    "lat": 56.32867,
+    "lon": 44.00205
+   },
+   {
+    "name": "Maputo",
+    "subtitle": "Mozambique",
+    "lat": -25.96553,
+    "lon": 32.58322
+   },
+   {
+    "name": "Dammam",
+    "subtitle": "Saudi Arabia",
+    "lat": 26.43442,
+    "lon": 50.10326
+   },
+   {
+    "name": "Ra’s Bayrūt",
+    "subtitle": "Lebanon",
+    "lat": 33.9,
+    "lon": 35.48333
+   },
+   {
+    "name": "Shiraz",
+    "subtitle": "Iran",
+    "lat": 29.61031,
+    "lon": 52.53113
+   },
+   {
+    "name": "Kananga",
+    "subtitle": "DR Congo",
+    "lat": -5.89624,
+    "lon": 22.41659
+   },
+   {
+    "name": "Kazan",
+    "subtitle": "Russia",
+    "lat": 55.78874,
+    "lon": 49.12214
+   },
+   {
+    "name": "Barquisimeto",
+    "subtitle": "Venezuela",
+    "lat": 10.0647,
+    "lon": -69.35703
+   },
+   {
+    "name": "Shubrā al Khaymah",
+    "subtitle": "Egypt",
+    "lat": 30.12511,
+    "lon": 31.25053
+   },
+   {
+    "name": "Port-au-Prince",
+    "subtitle": "Haiti",
+    "lat": 18.54349,
+    "lon": -72.33881
+   },
+   {
+    "name": "Suwon",
+    "subtitle": "South Korea",
+    "lat": 37.29111,
+    "lon": 127.00889
+   },
+   {
+    "name": "Callao",
+    "subtitle": "Peru",
+    "lat": -12.05162,
+    "lon": -77.13452
+   },
+   {
+    "name": "Karbala",
+    "subtitle": "Iraq",
+    "lat": 32.61603,
+    "lon": 44.02488
+   },
+   {
+    "name": "Sadr City",
+    "subtitle": "Iraq",
+    "lat": 33.3889,
+    "lon": 44.4583
+   },
+   {
+    "name": "Mombasa",
+    "subtitle": "Kenya",
+    "lat": -4.05466,
+    "lon": 39.66359
+   },
+   {
+    "name": "Mandalay",
+    "subtitle": "Myanmar",
+    "lat": 21.97473,
+    "lon": 96.08359
+   },
+   {
+    "name": "Barranquilla",
+    "subtitle": "Colombia",
+    "lat": 10.96854,
+    "lon": -74.78132
+   },
+   {
+    "name": "Chelyabinsk",
+    "subtitle": "Russia",
+    "lat": 55.1611,
+    "lon": 61.42877
+   },
+   {
+    "name": "Santiago de los Caballeros",
+    "subtitle": "Dominican Republic",
+    "lat": 19.45036,
+    "lon": -70.69085
+   },
+   {
+    "name": "Shymkent",
+    "subtitle": "Kazakhstan",
+    "lat": 42.30988,
+    "lon": 69.60042
+   },
+   {
+    "name": "Matola",
+    "subtitle": "Mozambique",
+    "lat": -25.96222,
+    "lon": 32.45889
+   },
+   {
+    "name": "Arequipa",
+    "subtitle": "Peru",
+    "lat": -16.39899,
+    "lon": -71.53747
+   },
+   {
+    "name": "Hong Kong Island",
+    "subtitle": "Hong Kong",
+    "lat": 22.26302,
+    "lon": 114.18419
+   },
+   {
+    "name": "Fes",
+    "subtitle": "Morocco",
+    "lat": 34.03313,
+    "lon": -5.00028
+   },
+   {
+    "name": "Nouakchott",
+    "subtitle": "Mauritania",
+    "lat": 18.08581,
+    "lon": -15.9785
+   },
+   {
+    "name": "Kisangani",
+    "subtitle": "DR Congo",
+    "lat": 0.51528,
+    "lon": 25.19099
+   },
+   {
+    "name": "Omsk",
+    "subtitle": "Russia",
+    "lat": 54.99244,
+    "lon": 73.36859
+   },
+   {
+    "name": "Pikine",
+    "subtitle": "Senegal",
+    "lat": 14.76457,
+    "lon": -17.39071
+   },
+   {
+    "name": "Prague",
+    "subtitle": "Czechia",
+    "lat": 50.08804,
+    "lon": 14.42076
+   },
+   {
+    "name": "Samara",
+    "subtitle": "Russia",
+    "lat": 53.20767,
+    "lon": 50.13553
+   },
+   {
+    "name": "Aba",
+    "subtitle": "Nigeria",
+    "lat": 5.10658,
+    "lon": 7.36667
+   },
+   {
+    "name": "Birmingham",
+    "subtitle": "United Kingdom",
+    "lat": 52.48142,
+    "lon": -1.89983
+   },
+   {
+    "name": "Copenhagen",
+    "subtitle": "Denmark",
+    "lat": 55.67594,
+    "lon": 12.56553
+   },
+   {
+    "name": "Sofia",
+    "subtitle": "Bulgaria",
+    "lat": 42.69751,
+    "lon": 23.32415
+   },
+   {
+    "name": "Yerevan",
+    "subtitle": "Armenia",
+    "lat": 40.17765,
+    "lon": 44.5126
+   },
+   {
+    "name": "Kigali",
+    "subtitle": "Rwanda",
+    "lat": -1.94995,
+    "lon": 30.05885
+   },
+   {
+    "name": "Malingao",
+    "subtitle": "Philippines",
+    "lat": 7.16083,
+    "lon": 124.475
+   },
+   {
+    "name": "Touba",
+    "subtitle": "Senegal",
+    "lat": 14.86229,
+    "lon": -15.87532
+   },
+   {
+    "name": "Lilongwe",
+    "subtitle": "Malawi",
+    "lat": -13.96692,
+    "lon": 33.78725
+   },
+   {
+    "name": "Mwanza",
+    "subtitle": "Tanzania",
+    "lat": -2.51667,
+    "lon": 32.9
+   },
+   {
+    "name": "Ulsan",
+    "subtitle": "South Korea",
+    "lat": 35.53722,
+    "lon": 129.31667
+   },
+   {
+    "name": "Oslo",
+    "subtitle": "Norway",
+    "lat": 59.91273,
+    "lon": 10.74609
+   },
+   {
+    "name": "Aden",
+    "subtitle": "Yemen",
+    "lat": 12.77957,
+    "lon": 45.03852
+   },
+   {
+    "name": "Trujillo",
+    "subtitle": "Peru",
+    "lat": -8.11599,
+    "lon": -79.02998
+   },
+   {
+    "name": "Goyang-si",
+    "subtitle": "South Korea",
+    "lat": 37.65639,
+    "lon": 126.835
+   },
+   {
+    "name": "Gqeberha",
+    "subtitle": "South Africa",
+    "lat": -33.96109,
+    "lon": 25.61494
+   },
+   {
+    "name": "Tbilisi",
+    "subtitle": "Georgia",
+    "lat": 41.69143,
+    "lon": 44.83412
+   },
+   {
+    "name": "Tangier",
+    "subtitle": "Morocco",
+    "lat": 35.76727,
+    "lon": -5.79975
+   },
+   {
+    "name": "Pointe-Noire",
+    "subtitle": "Republic of the Congo",
+    "lat": -4.77609,
+    "lon": 11.86352
+   },
+   {
+    "name": "Rangpur",
+    "subtitle": "Bangladesh",
+    "lat": 25.74664,
+    "lon": 89.25166
+   },
+   {
+    "name": "Kirkuk",
+    "subtitle": "Iraq",
+    "lat": 35.46806,
+    "lon": 44.39222
+   },
+   {
+    "name": "Ashgabat",
+    "subtitle": "Turkmenistan",
+    "lat": 37.95,
+    "lon": 58.38333
+   },
+   {
+    "name": "Köln",
+    "subtitle": "Germany",
+    "lat": 50.93333,
+    "lon": 6.95
+   },
+   {
+    "name": "Dublin",
+    "subtitle": "Ireland",
+    "lat": 53.33306,
+    "lon": -6.24889
+   },
+   {
+    "name": "Brussels",
+    "subtitle": "Belgium",
+    "lat": 50.85045,
+    "lon": 4.34878
+   },
+   {
+    "name": "Zamboanga",
+    "subtitle": "Philippines",
+    "lat": 6.91028,
+    "lon": 122.07389
+   },
+   {
+    "name": "Ottawa",
+    "subtitle": "Canada",
+    "lat": 45.41117,
+    "lon": -75.69812
+   },
+   {
+    "name": "Khartoum North",
+    "subtitle": "Sudan",
+    "lat": 15.64925,
+    "lon": 32.53458
+   }
+  ]
+ },
+ {
+  "level": 8,
+  "title": "Cities: Familiar Names",
+  "description": "Smaller capitals and notable cities.",
+  "pass_avg": 640,
+  "kind": "city",
+  "places": [
+   {
+    "name": "Edmonton",
+    "subtitle": "Canada",
+    "lat": 53.55014,
+    "lon": -113.46871
+   },
+   {
+    "name": "Odesa",
+    "subtitle": "Ukraine",
+    "lat": 46.48572,
+    "lon": 30.74383
+   },
+   {
+    "name": "Pest",
+    "subtitle": "Hungary",
+    "lat": 47.5,
+    "lon": 19.08333
+   },
+   {
+    "name": "Marrakesh",
+    "subtitle": "Morocco",
+    "lat": 31.63416,
+    "lon": -7.99994
+   },
+   {
+    "name": "Guatemala City",
+    "subtitle": "Guatemala",
+    "lat": 14.64072,
+    "lon": -90.51327
+   },
+   {
+    "name": "Kennedy",
+    "subtitle": "Colombia",
+    "lat": 4.6165,
+    "lon": -74.14597
+   },
+   {
+    "name": "Ciudad Guayana",
+    "subtitle": "Venezuela",
+    "lat": 8.35122,
+    "lon": -62.64102
+   },
+   {
+    "name": "Managua",
+    "subtitle": "Nicaragua",
+    "lat": 12.13282,
+    "lon": -86.2504
+   },
+   {
+    "name": "Salé",
+    "subtitle": "Morocco",
+    "lat": 34.0531,
+    "lon": -6.79846
+   },
+   {
+    "name": "Jerusalem",
+    "subtitle": "Israel",
+    "lat": 31.76904,
+    "lon": 35.21633
+   },
+   {
+    "name": "Dnipro",
+    "subtitle": "Ukraine",
+    "lat": 48.46664,
+    "lon": 35.04066
+   },
+   {
+    "name": "Cebu City",
+    "subtitle": "Philippines",
+    "lat": 10.31672,
+    "lon": 123.89071
+   },
+   {
+    "name": "Victoria",
+    "subtitle": "Hong Kong",
+    "lat": 22.2875,
+    "lon": 114.14417
+   },
+   {
+    "name": "Rosario",
+    "subtitle": "Argentina",
+    "lat": -32.94682,
+    "lon": -60.63932
+   },
+   {
+    "name": "Sulţānah",
+    "subtitle": "Saudi Arabia",
+    "lat": 24.49258,
+    "lon": 39.58572
+   },
+   {
+    "name": "Taiz",
+    "subtitle": "Yemen",
+    "lat": 13.57952,
+    "lon": 44.02091
+   },
+   {
+    "name": "Kingston",
+    "subtitle": "Jamaica",
+    "lat": 17.99702,
+    "lon": -76.79358
+   },
+   {
+    "name": "Naypyidaw",
+    "subtitle": "Myanmar",
+    "lat": 19.745,
+    "lon": 96.12972
+   },
+   {
+    "name": "Nay Pyi Taw",
+    "subtitle": "Myanmar",
+    "lat": 19.745,
+    "lon": 96.12972
+   },
+   {
+    "name": "Cartagena",
+    "subtitle": "Colombia",
+    "lat": 10.39817,
+    "lon": -75.49328
+   },
+   {
+    "name": "Naples",
+    "subtitle": "Italy",
+    "lat": 40.85216,
+    "lon": 14.26811
+   },
+   {
+    "name": "Bobo-Dioulasso",
+    "subtitle": "Burkina Faso",
+    "lat": 11.18064,
+    "lon": -4.29489
+   },
+   {
+    "name": "Blantyre",
+    "subtitle": "Malawi",
+    "lat": -15.78499,
+    "lon": 35.00854
+   },
+   {
+    "name": "Donetsk",
+    "subtitle": "Ukraine",
+    "lat": 48.023,
+    "lon": 37.80224
+   },
+   {
+    "name": "Bishkek",
+    "subtitle": "Kyrgyzstan",
+    "lat": 42.87,
+    "lon": 74.59
+   },
+   {
+    "name": "Qom",
+    "subtitle": "Iran",
+    "lat": 34.6401,
+    "lon": 50.8764
+   },
+   {
+    "name": "Mulenvos",
+    "subtitle": "Angola",
+    "lat": -8.86695,
+    "lon": 13.3344
+   },
+   {
+    "name": "Marseille",
+    "subtitle": "France",
+    "lat": 43.29695,
+    "lon": 5.38107
+   },
+   {
+    "name": "Soshanguve",
+    "subtitle": "South Africa",
+    "lat": -25.47288,
+    "lon": 28.09919
+   },
+   {
+    "name": "Rotterdam",
+    "subtitle": "Netherlands",
+    "lat": 51.9225,
+    "lon": 4.47917
+   },
+   {
+    "name": "Viana",
+    "subtitle": "Angola",
+    "lat": -8.90553,
+    "lon": 13.37499
+   },
+   {
+    "name": "Johor Bahru",
+    "subtitle": "Malaysia",
+    "lat": 1.4655,
+    "lon": 103.7578
+   },
+   {
+    "name": "Tegucigalpa",
+    "subtitle": "Honduras",
+    "lat": 14.0818,
+    "lon": -87.20681
+   },
+   {
+    "name": "Thanh Hóa",
+    "subtitle": "Vietnam",
+    "lat": 19.8,
+    "lon": 105.76667
+   },
+   {
+    "name": "Turin",
+    "subtitle": "Italy",
+    "lat": 45.07049,
+    "lon": 7.68682
+   },
+   {
+    "name": "Al Ain City",
+    "subtitle": "United Arab Emirates",
+    "lat": 24.19167,
+    "lon": 55.76056
+   },
+   {
+    "name": "Libreville",
+    "subtitle": "Gabon",
+    "lat": 0.39241,
+    "lon": 9.45356
+   },
+   {
+    "name": "Ulan Bator",
+    "subtitle": "Mongolia",
+    "lat": 47.90771,
+    "lon": 106.88324
+   },
+   {
+    "name": "Takeo",
+    "subtitle": "Cambodia",
+    "lat": 10.99081,
+    "lon": 104.78498
+   },
+   {
+    "name": "Cochabamba",
+    "subtitle": "Bolivia",
+    "lat": -17.38195,
+    "lon": -66.15995
+   },
+   {
+    "name": "Ahvaz",
+    "subtitle": "Iran",
+    "lat": 31.31901,
+    "lon": 48.6842
+   },
+   {
+    "name": "Vientiane",
+    "subtitle": "Laos",
+    "lat": 17.96667,
+    "lon": 102.6
+   },
+   {
+    "name": "Pietermaritzburg",
+    "subtitle": "South Africa",
+    "lat": -29.61679,
+    "lon": 30.39278
+   },
+   {
+    "name": "Kampung Baru Subang",
+    "subtitle": "Malaysia",
+    "lat": 3.15,
+    "lon": 101.53333
+   },
+   {
+    "name": "Bouaké",
+    "subtitle": "Ivory Coast",
+    "lat": 7.69385,
+    "lon": -5.03031
+   },
+   {
+    "name": "Valencia",
+    "subtitle": "Spain",
+    "lat": 39.47391,
+    "lon": -0.37966
+   },
+   {
+    "name": "Bukavu",
+    "subtitle": "DR Congo",
+    "lat": -2.49077,
+    "lon": 28.84281
+   },
+   {
+    "name": "Kraków",
+    "subtitle": "Poland",
+    "lat": 50.06143,
+    "lon": 19.93658
+   },
+   {
+    "name": "Barcelona",
+    "subtitle": "Venezuela",
+    "lat": 10.1384,
+    "lon": -64.68769
+   },
+   {
+    "name": "Bangui",
+    "subtitle": "Central African Republic",
+    "lat": 4.36122,
+    "lon": 18.55496
+   },
+   {
+    "name": "Petaling Jaya",
+    "subtitle": "Malaysia",
+    "lat": 3.10726,
+    "lon": 101.60671
+   },
+   {
+    "name": "Oran",
+    "subtitle": "Algeria",
+    "lat": 35.69906,
+    "lon": -0.63588
+   },
+   {
+    "name": "Freetown",
+    "subtitle": "Sierra Leone",
+    "lat": 8.48714,
+    "lon": -13.2356
+   },
+   {
+    "name": "San Pedro Sula",
+    "subtitle": "Honduras",
+    "lat": 15.50585,
+    "lon": -88.02588
+   },
+   {
+    "name": "Muscat",
+    "subtitle": "Oman",
+    "lat": 23.58413,
+    "lon": 58.40778
+   },
+   {
+    "name": "Zarqa",
+    "subtitle": "Jordan",
+    "lat": 32.07275,
+    "lon": 36.08796
+   },
+   {
+    "name": "Kolwezi",
+    "subtitle": "DR Congo",
+    "lat": -10.71484,
+    "lon": 25.46674
+   },
+   {
+    "name": "Vinh",
+    "subtitle": "Vietnam",
+    "lat": 18.67337,
+    "lon": 105.69232
+   },
+   {
+    "name": "Port Said",
+    "subtitle": "Egypt",
+    "lat": 31.26531,
+    "lon": 32.3019
+   },
+   {
+    "name": "Cúcuta",
+    "subtitle": "Colombia",
+    "lat": 7.90745,
+    "lon": -72.5049
+   },
+   {
+    "name": "Homs",
+    "subtitle": "Syria",
+    "lat": 34.72405,
+    "lon": 36.72559
+   },
+   {
+    "name": "Ibb",
+    "subtitle": "Yemen",
+    "lat": 13.96667,
+    "lon": 44.18333
+   },
+   {
+    "name": "Nampula",
+    "subtitle": "Mozambique",
+    "lat": -15.11646,
+    "lon": 39.2666
+   },
+   {
+    "name": "Bujumbura",
+    "subtitle": "Burundi",
+    "lat": -3.38193,
+    "lon": 29.36142
+   },
+   {
+    "name": "Dodoma",
+    "subtitle": "Tanzania",
+    "lat": -6.17221,
+    "lon": 35.73947
+   },
+   {
+    "name": "Rajshahi",
+    "subtitle": "Bangladesh",
+    "lat": 24.374,
+    "lon": 88.60114
+   },
+   {
+    "name": "Ipoh",
+    "subtitle": "Malaysia",
+    "lat": 4.5841,
+    "lon": 101.0829
+   },
+   {
+    "name": "Benghazi",
+    "subtitle": "Libya",
+    "lat": 32.11486,
+    "lon": 20.06859
+   },
+   {
+    "name": "Winnipeg",
+    "subtitle": "Canada",
+    "lat": 49.8844,
+    "lon": -97.14704
+   },
+   {
+    "name": "Andijon",
+    "subtitle": "Uzbekistan",
+    "lat": 40.78338,
+    "lon": 72.35067
+   },
+   {
+    "name": "Buraydah",
+    "subtitle": "Saudi Arabia",
+    "lat": 26.32599,
+    "lon": 43.97497
+   },
+   {
+    "name": "Riga",
+    "subtitle": "Latvia",
+    "lat": 56.946,
+    "lon": 24.10589
+   },
+   {
+    "name": "Amsterdam",
+    "subtitle": "Netherlands",
+    "lat": 52.37403,
+    "lon": 4.88969
+   },
+   {
+    "name": "Shah Alam",
+    "subtitle": "Malaysia",
+    "lat": 3.08507,
+    "lon": 101.53281
+   },
+   {
+    "name": "Al Ḩudaydah",
+    "subtitle": "Yemen",
+    "lat": 14.79781,
+    "lon": 42.95452
+   },
+   {
+    "name": "Kikolo",
+    "subtitle": "Angola",
+    "lat": -8.7815,
+    "lon": 13.33384
+   },
+   {
+    "name": "Maianga",
+    "subtitle": "Angola",
+    "lat": -8.84693,
+    "lon": 13.23698
+   },
+   {
+    "name": "Evaton",
+    "subtitle": "South Africa",
+    "lat": -26.53333,
+    "lon": 27.85
+   },
+   {
+    "name": "Mississauga",
+    "subtitle": "Canada",
+    "lat": 43.5789,
+    "lon": -79.6583
+   },
+   {
+    "name": "Lviv",
+    "subtitle": "Ukraine",
+    "lat": 49.83826,
+    "lon": 24.02324
+   },
+   {
+    "name": "Namangan",
+    "subtitle": "Uzbekistan",
+    "lat": 40.9983,
+    "lon": 71.67257
+   },
+   {
+    "name": "Zaporizhzhya",
+    "subtitle": "Ukraine",
+    "lat": 47.85167,
+    "lon": 35.11714
+   },
+   {
+    "name": "Zanzibar",
+    "subtitle": "Tanzania",
+    "lat": -6.16394,
+    "lon": 39.19793
+   },
+   {
+    "name": "Latakia",
+    "subtitle": "Syria",
+    "lat": 35.53125,
+    "lon": 35.79088
+   },
+   {
+    "name": "Subang Jaya",
+    "subtitle": "Malaysia",
+    "lat": 3.04384,
+    "lon": 101.58062
+   },
+   {
+    "name": "Santo Domingo Oeste",
+    "subtitle": "Dominican Republic",
+    "lat": 18.5,
+    "lon": -70
+   },
+   {
+    "name": "Santo Domingo Este",
+    "subtitle": "Dominican Republic",
+    "lat": 18.48511,
+    "lon": -69.84757
+   },
+   {
+    "name": "Suez",
+    "subtitle": "Egypt",
+    "lat": 29.97371,
+    "lon": 32.52627
+   },
+   {
+    "name": "Agadir",
+    "subtitle": "Morocco",
+    "lat": 30.42018,
+    "lon": -9.59815
+   },
+   {
+    "name": "Sarajevo",
+    "subtitle": "Bosnia and Herzegovina",
+    "lat": 43.84864,
+    "lon": 18.35644
+   },
+   {
+    "name": "Tunis",
+    "subtitle": "Tunisia",
+    "lat": 36.81897,
+    "lon": 10.16579
+   },
+   {
+    "name": "Washington D.C.",
+    "subtitle": "United States",
+    "lat": 38.89511,
+    "lon": -77.03637
+   },
+   {
+    "name": "Ta’if",
+    "subtitle": "Saudi Arabia",
+    "lat": 21.27028,
+    "lon": 40.41583
+   },
+   {
+    "name": "Hlaingthaya",
+    "subtitle": "Myanmar",
+    "lat": 16.85,
+    "lon": 96.06667
+   },
+   {
+    "name": "Beira",
+    "subtitle": "Mozambique",
+    "lat": -19.84361,
+    "lon": 34.83889
+   },
+   {
+    "name": "Zaragoza",
+    "subtitle": "Spain",
+    "lat": 41.65606,
+    "lon": -0.87734
+   },
+   {
+    "name": "Sevilla",
+    "subtitle": "Spain",
+    "lat": 37.38283,
+    "lon": -5.97317
+   },
+   {
+    "name": "Dushanbe",
+    "subtitle": "Tajikistan",
+    "lat": 38.53575,
+    "lon": 68.77905
+   },
+   {
+    "name": "Cotonou",
+    "subtitle": "Benin",
+    "lat": 6.36536,
+    "lon": 2.41833
+   },
+   {
+    "name": "Wrocław",
+    "subtitle": "Poland",
+    "lat": 51.10286,
+    "lon": 17.03006
+   },
+   {
+    "name": "Madīnat an Naşr",
+    "subtitle": "Egypt",
+    "lat": 30.06667,
+    "lon": 31.3
+   },
+   {
+    "name": "Camama",
+    "subtitle": "Angola",
+    "lat": -8.93611,
+    "lon": 13.26518
+   },
+   {
+    "name": "Tabuk",
+    "subtitle": "Saudi Arabia",
+    "lat": 28.3998,
+    "lon": 36.57151
+   },
+   {
+    "name": "Kitwe",
+    "subtitle": "Zambia",
+    "lat": -12.80243,
+    "lon": 28.21323
+   },
+   {
+    "name": "Bulawayo",
+    "subtitle": "Zimbabwe",
+    "lat": -20.15,
+    "lon": 28.58333
+   },
+   {
+    "name": "Athens",
+    "subtitle": "Greece",
+    "lat": 37.98376,
+    "lon": 23.72784
+   },
+   {
+    "name": "Zagreb",
+    "subtitle": "Croatia",
+    "lat": 45.81444,
+    "lon": 15.97798
+   },
+   {
+    "name": "Vancouver",
+    "subtitle": "Canada",
+    "lat": 49.24966,
+    "lon": -123.11934
+   },
+   {
+    "name": "Helsinki",
+    "subtitle": "Finland",
+    "lat": 60.16952,
+    "lon": 24.93545
+   },
+   {
+    "name": "Brampton",
+    "subtitle": "Canada",
+    "lat": 43.68341,
+    "lon": -79.76633
+   },
+   {
+    "name": "Golfe",
+    "subtitle": "Angola",
+    "lat": -8.86639,
+    "lon": 13.26173
+   },
+   {
+    "name": "Soacha",
+    "subtitle": "Colombia",
+    "lat": 4.57937,
+    "lon": -74.21682
+   },
+   {
+    "name": "Calumbo",
+    "subtitle": "Angola",
+    "lat": -9.14692,
+    "lon": 13.41936
+   },
+   {
+    "name": "Frankfurt am Main",
+    "subtitle": "Germany",
+    "lat": 50.11552,
+    "lon": 8.68417
+   },
+   {
+    "name": "Macau",
+    "subtitle": "MO",
+    "lat": 22.20056,
+    "lon": 113.54611
+   },
+   {
+    "name": "Palermo",
+    "subtitle": "Italy",
+    "lat": 38.1166,
+    "lon": 13.3636
+   },
+   {
+    "name": "Colombo",
+    "subtitle": "Sri Lanka",
+    "lat": 6.93548,
+    "lon": 79.84868
+   },
+   {
+    "name": "Maturín",
+    "subtitle": "Venezuela",
+    "lat": 9.74569,
+    "lon": -63.18323
+   },
+   {
+    "name": "Hoji ya Henda",
+    "subtitle": "Angola",
+    "lat": -8.80523,
+    "lon": 13.2897
+   },
+   {
+    "name": "Gold Coast",
+    "subtitle": "Australia",
+    "lat": -28.00029,
+    "lon": 153.43088
+   },
+   {
+    "name": "Łódź",
+    "subtitle": "Poland",
+    "lat": 51.77058,
+    "lon": 19.47395
+   },
+   {
+    "name": "Al Aḩmadī",
+    "subtitle": "Kuwait",
+    "lat": 29.07694,
+    "lon": 48.08389
+   },
+   {
+    "name": "Cuenca",
+    "subtitle": "Ecuador",
+    "lat": -2.8953,
+    "lon": -78.9963
+   },
+   {
+    "name": "Chișinău",
+    "subtitle": "Moldova",
+    "lat": 47.00902,
+    "lon": 28.85938
+   },
+   {
+    "name": "Likasi",
+    "subtitle": "DR Congo",
+    "lat": -10.98303,
+    "lon": 26.7384
+   },
+   {
+    "name": "Comilla",
+    "subtitle": "Bangladesh",
+    "lat": 23.46186,
+    "lon": 91.18503
+   },
+   {
+    "name": "Tshikapa",
+    "subtitle": "DR Congo",
+    "lat": -6.41621,
+    "lon": 20.79995
+   },
+   {
+    "name": "Piura",
+    "subtitle": "Peru",
+    "lat": -5.18192,
+    "lon": -80.65715
+   },
+   {
+    "name": "Ndola",
+    "subtitle": "Zambia",
+    "lat": -12.95867,
+    "lon": 28.63659
+   },
+   {
+    "name": "Djibouti",
+    "subtitle": "Djibouti",
+    "lat": 11.58901,
+    "lon": 43.14503
+   },
+   {
+    "name": "Glasgow",
+    "subtitle": "United Kingdom",
+    "lat": 55.86515,
+    "lon": -4.25763
+   },
+   {
+    "name": "Al Mansurah",
+    "subtitle": "Egypt",
+    "lat": 31.03637,
+    "lon": 31.38069
+   },
+   {
+    "name": "Kermanshah",
+    "subtitle": "Iran",
+    "lat": 34.31417,
+    "lon": 47.065
+   },
+   {
+    "name": "Düsseldorf",
+    "subtitle": "Germany",
+    "lat": 51.22319,
+    "lon": 6.77927
+   },
+   {
+    "name": "Villa Nueva",
+    "subtitle": "Guatemala",
+    "lat": 14.52512,
+    "lon": -90.58544
+   },
+   {
+    "name": "Arusha",
+    "subtitle": "Tanzania",
+    "lat": -3.36667,
+    "lon": 36.68333
+   },
+   {
+    "name": "Stuttgart",
+    "subtitle": "Germany",
+    "lat": 48.78232,
+    "lon": 9.17702
+   },
+   {
+    "name": "Chiclayo",
+    "subtitle": "Peru",
+    "lat": -6.77008,
+    "lon": -79.85495
+   },
+   {
+    "name": "Gothenburg",
+    "subtitle": "Sweden",
+    "lat": 57.70716,
+    "lon": 11.96679
+   },
+   {
+    "name": "Bukit Rahman Putra",
+    "subtitle": "Malaysia",
+    "lat": 3.21727,
+    "lon": 101.5608
+   },
+   {
+    "name": "Kryvyy Rih",
+    "subtitle": "Ukraine",
+    "lat": 47.90572,
+    "lon": 33.39404
+   },
+   {
+    "name": "Islamabad",
+    "subtitle": "Pakistan",
+    "lat": 33.72148,
+    "lon": 73.04329
+   },
+   {
+    "name": "Pokhara",
+    "subtitle": "Nepal",
+    "lat": 28.26689,
+    "lon": 83.96851
+   },
+   {
+    "name": "Borama",
+    "subtitle": "Somalia",
+    "lat": 9.93611,
+    "lon": 43.18278
+   },
+   {
+    "name": "Pallabi",
+    "subtitle": "Bangladesh",
+    "lat": 23.825,
+    "lon": 90.37
+   },
+   {
+    "name": "Samarkand",
+    "subtitle": "Uzbekistan",
+    "lat": 39.65456,
+    "lon": 66.96445
+   },
+   {
+    "name": "Mukalla",
+    "subtitle": "Yemen",
+    "lat": 14.54248,
+    "lon": 49.12424
+   },
+   {
+    "name": "Mar del Plata",
+    "subtitle": "Argentina",
+    "lat": -38.00042,
+    "lon": -57.5562
+   },
+   {
+    "name": "Essen",
+    "subtitle": "Germany",
+    "lat": 51.45657,
+    "lon": 7.01228
+   },
+   {
+    "name": "Al Maḩallah al Kubrá",
+    "subtitle": "Egypt",
+    "lat": 30.97063,
+    "lon": 31.1669
+   }
+  ]
+ },
+ {
+  "level": 9,
+  "title": "Cities: Digging Deeper",
+  "description": "Less prominent capitals and cities.",
+  "pass_avg": 660,
+  "kind": "city",
+  "places": [
+   {
+    "name": "Málaga",
+    "subtitle": "Spain",
+    "lat": 36.72016,
+    "lon": -4.42034
+   },
+   {
+    "name": "Dortmund",
+    "subtitle": "Germany",
+    "lat": 51.51494,
+    "lon": 7.466
+   },
+   {
+    "name": "New Kingston",
+    "subtitle": "Jamaica",
+    "lat": 18.00747,
+    "lon": -76.78319
+   },
+   {
+    "name": "Pelentong",
+    "subtitle": "Malaysia",
+    "lat": 1.5243,
+    "lon": 103.824
+   },
+   {
+    "name": "Bucaramanga",
+    "subtitle": "Colombia",
+    "lat": 7.125,
+    "lon": -73.11895
+   },
+   {
+    "name": "Genoa",
+    "subtitle": "Italy",
+    "lat": 44.40478,
+    "lon": 8.94439
+   },
+   {
+    "name": "Herāt",
+    "subtitle": "Afghanistan",
+    "lat": 34.34817,
+    "lon": 62.19967
+   },
+   {
+    "name": "Nakuru",
+    "subtitle": "Kenya",
+    "lat": -0.30719,
+    "lon": 36.07225
+   },
+   {
+    "name": "Irbid",
+    "subtitle": "Jordan",
+    "lat": 32.55556,
+    "lon": 35.85
+   },
+   {
+    "name": "Manchester",
+    "subtitle": "United Kingdom",
+    "lat": 53.48095,
+    "lon": -2.23743
+   },
+   {
+    "name": "Meknes",
+    "subtitle": "Morocco",
+    "lat": 33.89352,
+    "lon": -5.54727
+   },
+   {
+    "name": "Puente Alto",
+    "subtitle": "Chile",
+    "lat": -33.61169,
+    "lon": -70.57577
+   },
+   {
+    "name": "Nyala",
+    "subtitle": "Sudan",
+    "lat": 12.04888,
+    "lon": 24.88069
+   },
+   {
+    "name": "Asmara",
+    "subtitle": "Eritrea",
+    "lat": 15.33805,
+    "lon": 38.93184
+   },
+   {
+    "name": "Hamhŭng",
+    "subtitle": "North Korea",
+    "lat": 39.91833,
+    "lon": 127.53639
+   },
+   {
+    "name": "Sheffield",
+    "subtitle": "United Kingdom",
+    "lat": 53.38297,
+    "lon": -1.4659
+   },
+   {
+    "name": "Santiago de Cuba",
+    "subtitle": "Cuba",
+    "lat": 20.02287,
+    "lon": -75.82171
+   },
+   {
+    "name": "Balbala",
+    "subtitle": "Djibouti",
+    "lat": 11.56194,
+    "lon": 43.10666
+   },
+   {
+    "name": "Banqiao",
+    "subtitle": "Taiwan",
+    "lat": 25.01427,
+    "lon": 121.46719
+   },
+   {
+    "name": "San Miguel de Tucumán",
+    "subtitle": "Argentina",
+    "lat": -26.81601,
+    "lon": -65.21051
+   },
+   {
+    "name": "Sevastopol",
+    "subtitle": "Ukraine",
+    "lat": 44.60795,
+    "lon": 33.52134
+   },
+   {
+    "name": "Mirpur Model Thana",
+    "subtitle": "Bangladesh",
+    "lat": 23.80931,
+    "lon": 90.36093
+   },
+   {
+    "name": "Vilnius",
+    "subtitle": "Lithuania",
+    "lat": 54.68916,
+    "lon": 25.2798
+   },
+   {
+    "name": "Mbeya",
+    "subtitle": "Tanzania",
+    "lat": -8.9,
+    "lon": 33.45
+   },
+   {
+    "name": "Oujda",
+    "subtitle": "Morocco",
+    "lat": 34.68139,
+    "lon": -1.90858
+   },
+   {
+    "name": "Leeds",
+    "subtitle": "United Kingdom",
+    "lat": 53.79648,
+    "lon": -1.54785
+   },
+   {
+    "name": "Poznań",
+    "subtitle": "Poland",
+    "lat": 52.40692,
+    "lon": 16.92993
+   },
+   {
+    "name": "Nansana",
+    "subtitle": "Uganda",
+    "lat": 0.36389,
+    "lon": 32.52861
+   },
+   {
+    "name": "Ar Raqqah",
+    "subtitle": "Syria",
+    "lat": 35.95283,
+    "lon": 39.00788
+   },
+   {
+    "name": "Antwerp",
+    "subtitle": "Belgium",
+    "lat": 51.22047,
+    "lon": 4.40026
+   },
+   {
+    "name": "San Salvador",
+    "subtitle": "El Salvador",
+    "lat": 13.68935,
+    "lon": -89.18718
+   },
+   {
+    "name": "Mazār-e Sharīf",
+    "subtitle": "Afghanistan",
+    "lat": 36.70904,
+    "lon": 67.11087
+   },
+   {
+    "name": "Kandahār",
+    "subtitle": "Afghanistan",
+    "lat": 31.61332,
+    "lon": 65.71013
+   },
+   {
+    "name": "Lyon",
+    "subtitle": "France",
+    "lat": 45.74906,
+    "lon": 4.84789
+   },
+   {
+    "name": "Salta",
+    "subtitle": "Argentina",
+    "lat": -24.80645,
+    "lon": -65.41999
+   },
+   {
+    "name": "Lisbon",
+    "subtitle": "Portugal",
+    "lat": 38.72509,
+    "lon": -9.1498
+   },
+   {
+    "name": "Edinburgh",
+    "subtitle": "United Kingdom",
+    "lat": 55.95206,
+    "lon": -3.19648
+   },
+   {
+    "name": "Toulouse",
+    "subtitle": "France",
+    "lat": 43.60426,
+    "lon": 1.44367
+   },
+   {
+    "name": "Carrefour",
+    "subtitle": "Haiti",
+    "lat": 18.53333,
+    "lon": -72.4
+   },
+   {
+    "name": "Buda",
+    "subtitle": "Hungary",
+    "lat": 47.5,
+    "lon": 19.03333
+   },
+   {
+    "name": "Newcastle",
+    "subtitle": "Australia",
+    "lat": -32.92953,
+    "lon": 151.7801
+   },
+   {
+    "name": "Tuen Mun",
+    "subtitle": "Hong Kong",
+    "lat": 22.39175,
+    "lon": 113.97157
+   },
+   {
+    "name": "Maipú",
+    "subtitle": "Chile",
+    "lat": -33.51421,
+    "lon": -70.7651
+   },
+   {
+    "name": "Homyel'",
+    "subtitle": "Belarus",
+    "lat": 52.4345,
+    "lon": 30.9754
+   },
+   {
+    "name": "Aktobe",
+    "subtitle": "Kazakhstan",
+    "lat": 50.27969,
+    "lon": 57.20718
+   },
+   {
+    "name": "Karagandy",
+    "subtitle": "Kazakhstan",
+    "lat": 49.80187,
+    "lon": 73.10211
+   },
+   {
+    "name": "Liverpool",
+    "subtitle": "United Kingdom",
+    "lat": 53.41058,
+    "lon": -2.97794
+   },
+   {
+    "name": "Sha Tin",
+    "subtitle": "Hong Kong",
+    "lat": 22.38333,
+    "lon": 114.18333
+   },
+   {
+    "name": "Ruiru",
+    "subtitle": "Kenya",
+    "lat": -1.14665,
+    "lon": 36.96087
+   },
+   {
+    "name": "Ajman",
+    "subtitle": "United Arab Emirates",
+    "lat": 25.40177,
+    "lon": 55.47878
+   },
+   {
+    "name": "Port Sudan",
+    "subtitle": "Sudan",
+    "lat": 19.61745,
+    "lon": 37.21644
+   },
+   {
+    "name": "Gdańsk",
+    "subtitle": "Poland",
+    "lat": 54.35227,
+    "lon": 18.64912
+   },
+   {
+    "name": "Jijiga",
+    "subtitle": "Ethiopia",
+    "lat": 9.35,
+    "lon": 42.8
+   },
+   {
+    "name": "Bristol",
+    "subtitle": "United Kingdom",
+    "lat": 51.45523,
+    "lon": -2.59665
+   },
+   {
+    "name": "Hargeysa",
+    "subtitle": "Somalia",
+    "lat": 9.56,
+    "lon": 44.065
+   },
+   {
+    "name": "Taoyuan",
+    "subtitle": "Taiwan",
+    "lat": 24.99368,
+    "lon": 121.29696
+   },
+   {
+    "name": "Eldoret",
+    "subtitle": "Kenya",
+    "lat": 0.52036,
+    "lon": 35.26993
+   },
+   {
+    "name": "Skopje",
+    "subtitle": "North Macedonia",
+    "lat": 41.99646,
+    "lon": 21.43141
+   },
+   {
+    "name": "The Hague",
+    "subtitle": "Netherlands",
+    "lat": 52.07667,
+    "lon": 4.29861
+   },
+   {
+    "name": "Murcia",
+    "subtitle": "Spain",
+    "lat": 37.98704,
+    "lon": -1.13004
+   },
+   {
+    "name": "Morogoro",
+    "subtitle": "Tanzania",
+    "lat": -6.82102,
+    "lon": 37.66122
+   },
+   {
+    "name": "Seeb",
+    "subtitle": "Oman",
+    "lat": 23.67027,
+    "lon": 58.18911
+   },
+   {
+    "name": "Gonder",
+    "subtitle": "Ethiopia",
+    "lat": 12.6,
+    "lon": 37.46667
+   },
+   {
+    "name": "Mixco",
+    "subtitle": "Guatemala",
+    "lat": 14.63077,
+    "lon": -90.60711
+   },
+   {
+    "name": "Maracay",
+    "subtitle": "Venezuela",
+    "lat": 10.24972,
+    "lon": -67.59475
+   },
+   {
+    "name": "Tamale",
+    "subtitle": "Ghana",
+    "lat": 9.40079,
+    "lon": -0.8393
+   },
+   {
+    "name": "Kira",
+    "subtitle": "Uganda",
+    "lat": 0.4,
+    "lon": 32.63333
+   },
+   {
+    "name": "Ḩamāh",
+    "subtitle": "Syria",
+    "lat": 35.13179,
+    "lon": 36.75783
+   },
+   {
+    "name": "Santo Domingo de los Colorados",
+    "subtitle": "Ecuador",
+    "lat": -0.25368,
+    "lon": -79.17628
+   },
+   {
+    "name": "Ţarţūs",
+    "subtitle": "Syria",
+    "lat": 34.88902,
+    "lon": 35.88659
+   },
+   {
+    "name": "Mek'ele",
+    "subtitle": "Ethiopia",
+    "lat": 13.49667,
+    "lon": 39.47528
+   },
+   {
+    "name": "Nazrēt",
+    "subtitle": "Ethiopia",
+    "lat": 8.55,
+    "lon": 39.26667
+   },
+   {
+    "name": "Huancayo",
+    "subtitle": "Peru",
+    "lat": -12.06866,
+    "lon": -75.21027
+   },
+   {
+    "name": "Namp’o",
+    "subtitle": "North Korea",
+    "lat": 38.7375,
+    "lon": 125.40778
+   },
+   {
+    "name": "Kahama",
+    "subtitle": "Tanzania",
+    "lat": -3.83333,
+    "lon": 32.6
+   },
+   {
+    "name": "Hsinchu",
+    "subtitle": "Taiwan",
+    "lat": 24.80361,
+    "lon": 120.96861
+   },
+   {
+    "name": "Warder",
+    "subtitle": "Ethiopia",
+    "lat": 6.97444,
+    "lon": 45.34083
+   },
+   {
+    "name": "Juba",
+    "subtitle": "South Sudan",
+    "lat": 4.85165,
+    "lon": 31.58247
+   },
+   {
+    "name": "Constantine",
+    "subtitle": "Algeria",
+    "lat": 36.365,
+    "lon": 6.61472
+   },
+   {
+    "name": "Korhogo",
+    "subtitle": "Ivory Coast",
+    "lat": 9.45803,
+    "lon": -5.62961
+   },
+   {
+    "name": "Bissau",
+    "subtitle": "Guinea-Bissau",
+    "lat": 11.86357,
+    "lon": -15.59767
+   },
+   {
+    "name": "Mawlamyine",
+    "subtitle": "Myanmar",
+    "lat": 16.49051,
+    "lon": 97.62825
+   },
+   {
+    "name": "Palma",
+    "subtitle": "Spain",
+    "lat": 39.56939,
+    "lon": 2.65024
+   },
+   {
+    "name": "Sunch’ŏn",
+    "subtitle": "North Korea",
+    "lat": 39.43167,
+    "lon": 125.93278
+   },
+   {
+    "name": "Tel Aviv",
+    "subtitle": "Israel",
+    "lat": 32.08088,
+    "lon": 34.78057
+   },
+   {
+    "name": "Sham Shui Po",
+    "subtitle": "Hong Kong",
+    "lat": 22.33023,
+    "lon": 114.15945
+   },
+   {
+    "name": "Cusco",
+    "subtitle": "Peru",
+    "lat": -13.53188,
+    "lon": -71.96701
+   },
+   {
+    "name": "East Jerusalem",
+    "subtitle": "Palestine",
+    "lat": 31.78336,
+    "lon": 35.23388
+   },
+   {
+    "name": "Sumgayit",
+    "subtitle": "Azerbaijan",
+    "lat": 40.58972,
+    "lon": 49.66861
+   },
+   {
+    "name": "Bratislava",
+    "subtitle": "Slovakia",
+    "lat": 48.14816,
+    "lon": 17.10674
+   },
+   {
+    "name": "Al Ḩasakah",
+    "subtitle": "Syria",
+    "lat": 36.50237,
+    "lon": 40.74772
+   },
+   {
+    "name": "Awasa",
+    "subtitle": "Ethiopia",
+    "lat": 7.06205,
+    "lon": 38.47635
+   },
+   {
+    "name": "Chimoio",
+    "subtitle": "Mozambique",
+    "lat": -19.11639,
+    "lon": 33.48333
+   },
+   {
+    "name": "Daloa",
+    "subtitle": "Ivory Coast",
+    "lat": 6.87735,
+    "lon": -6.45022
+   },
+   {
+    "name": "Bamenda",
+    "subtitle": "Cameroon",
+    "lat": 5.9597,
+    "lon": 10.14597
+   },
+   {
+    "name": "Christchurch",
+    "subtitle": "New Zealand",
+    "lat": -43.53333,
+    "lon": 172.63333
+   },
+   {
+    "name": "Tirana",
+    "subtitle": "Albania",
+    "lat": 41.32744,
+    "lon": 19.81866
+   },
+   {
+    "name": "San Juan",
+    "subtitle": "Puerto Rico",
+    "lat": 18.46633,
+    "lon": -66.10572
+   },
+   {
+    "name": "Zürich",
+    "subtitle": "Switzerland",
+    "lat": 47.36667,
+    "lon": 8.55
+   },
+   {
+    "name": "Bunamwaya",
+    "subtitle": "Uganda",
+    "lat": 0.25344,
+    "lon": 32.55723
+   },
+   {
+    "name": "Ciudad Bolívar",
+    "subtitle": "Venezuela",
+    "lat": 8.12366,
+    "lon": -63.54694
+   },
+   {
+    "name": "Koumassi",
+    "subtitle": "Ivory Coast",
+    "lat": 5.29716,
+    "lon": -3.96753
+   },
+   {
+    "name": "Gaza",
+    "subtitle": "Palestine",
+    "lat": 31.50161,
+    "lon": 34.46672
+   },
+   {
+    "name": "Panama City",
+    "subtitle": "Panama",
+    "lat": 8.9936,
+    "lon": -79.51973
+   },
+   {
+    "name": "Kassala",
+    "subtitle": "Sudan",
+    "lat": 15.45099,
+    "lon": 36.39998
+   },
+   {
+    "name": "Antofagasta",
+    "subtitle": "Chile",
+    "lat": -23.65094,
+    "lon": -70.39752
+   },
+   {
+    "name": "Dayrah",
+    "subtitle": "United Arab Emirates",
+    "lat": 25.27143,
+    "lon": 55.30207
+   },
+   {
+    "name": "West Jerusalem",
+    "subtitle": "Israel",
+    "lat": 31.78199,
+    "lon": 35.21961
+   },
+   {
+    "name": "Sunshine Coast",
+    "subtitle": "Australia",
+    "lat": -26.65682,
+    "lon": 153.07955
+   },
+   {
+    "name": "Kisumu",
+    "subtitle": "Kenya",
+    "lat": -0.10221,
+    "lon": 34.76171
+   },
+   {
+    "name": "Szczecin",
+    "subtitle": "Poland",
+    "lat": 53.42894,
+    "lon": 14.55302
+   },
+   {
+    "name": "Delmas",
+    "subtitle": "Haiti",
+    "lat": 18.54478,
+    "lon": -72.30036
+   },
+   {
+    "name": "Bologna",
+    "subtitle": "Italy",
+    "lat": 44.49381,
+    "lon": 11.33875
+   },
+   {
+    "name": "Tallinn",
+    "subtitle": "Estonia",
+    "lat": 59.43696,
+    "lon": 24.75353
+   },
+   {
+    "name": "Tanga",
+    "subtitle": "Tanzania",
+    "lat": -5.06893,
+    "lon": 39.09875
+   },
+   {
+    "name": "El Obeid",
+    "subtitle": "Sudan",
+    "lat": 13.18421,
+    "lon": 30.21669
+   },
+   {
+    "name": "Santa Fe",
+    "subtitle": "Argentina",
+    "lat": -31.64881,
+    "lon": -60.70868
+   },
+   {
+    "name": "San-Pédro",
+    "subtitle": "Ivory Coast",
+    "lat": 4.74851,
+    "lon": -6.6363
+   },
+   {
+    "name": "Takoradi",
+    "subtitle": "Ghana",
+    "lat": 4.89816,
+    "lon": -1.76029
+   },
+   {
+    "name": "Samut Prakan",
+    "subtitle": "Thailand",
+    "lat": 13.5976,
+    "lon": 100.5972
+   },
+   {
+    "name": "Ambato",
+    "subtitle": "Ecuador",
+    "lat": -1.24908,
+    "lon": -78.61675
+   },
+   {
+    "name": "Windhoek",
+    "subtitle": "Namibia",
+    "lat": -22.55941,
+    "lon": 17.08323
+   },
+   {
+    "name": "Abomey-Calavi",
+    "subtitle": "Benin",
+    "lat": 6.44852,
+    "lon": 2.35566
+   },
+   {
+    "name": "Sector 3",
+    "subtitle": "Romania",
+    "lat": 44.4234,
+    "lon": 26.16874
+   },
+   {
+    "name": "Las Palmas de Gran Canaria",
+    "subtitle": "Spain",
+    "lat": 28.10178,
+    "lon": -15.41573
+   },
+   {
+    "name": "Bawshar",
+    "subtitle": "Oman",
+    "lat": 23.57769,
+    "lon": 58.39982
+   },
+   {
+    "name": "Wellington",
+    "subtitle": "New Zealand",
+    "lat": -41.28664,
+    "lon": 174.77557
+   },
+   {
+    "name": "Brno",
+    "subtitle": "Czechia",
+    "lat": 49.19522,
+    "lon": 16.60796
+   },
+   {
+    "name": "Iaşi",
+    "subtitle": "Romania",
+    "lat": 47.16667,
+    "lon": 27.6
+   },
+   {
+    "name": "Iquitos",
+    "subtitle": "Peru",
+    "lat": -3.74814,
+    "lon": -73.2529
+   },
+   {
+    "name": "Pétionville",
+    "subtitle": "Haiti",
+    "lat": 18.5125,
+    "lon": -72.28528
+   },
+   {
+    "name": "Utrecht",
+    "subtitle": "Netherlands",
+    "lat": 52.09083,
+    "lon": 5.12222
+   },
+   {
+    "name": "Bafoussam",
+    "subtitle": "Cameroon",
+    "lat": 5.47775,
+    "lon": 10.41759
+   },
+   {
+    "name": "Chitungwiza",
+    "subtitle": "Zimbabwe",
+    "lat": -18.01274,
+    "lon": 31.07555
+   },
+   {
+    "name": "Bharatpur",
+    "subtitle": "Nepal",
+    "lat": 27.68027,
+    "lon": 84.43647
+   },
+   {
+    "name": "Canberra",
+    "subtitle": "Australia",
+    "lat": -35.28346,
+    "lon": 149.12807
+   },
+   {
+    "name": "Avellaneda",
+    "subtitle": "Argentina",
+    "lat": -34.66018,
+    "lon": -58.36744
+   },
+   {
+    "name": "Florence",
+    "subtitle": "Italy",
+    "lat": 43.77925,
+    "lon": 11.24626
+   },
+   {
+    "name": "Al Qadarif",
+    "subtitle": "Sudan",
+    "lat": 14.03493,
+    "lon": 35.38344
+   },
+   {
+    "name": "Hrodna",
+    "subtitle": "Belarus",
+    "lat": 53.6758,
+    "lon": 23.82887
+   },
+   {
+    "name": "Keelung",
+    "subtitle": "Taiwan",
+    "lat": 25.13089,
+    "lon": 121.74094
+   },
+   {
+    "name": "Malmö",
+    "subtitle": "Sweden",
+    "lat": 55.60587,
+    "lon": 13.00073
+   },
+   {
+    "name": "Manukau City",
+    "subtitle": "New Zealand",
+    "lat": -36.99282,
+    "lon": 174.87986
+   },
+   {
+    "name": "Maradi",
+    "subtitle": "Niger",
+    "lat": 13.5,
+    "lon": 7.10174
+   },
+   {
+    "name": "Maseru",
+    "subtitle": "Lesotho",
+    "lat": -29.31667,
+    "lon": 27.48333
+   },
+   {
+    "name": "Vitebsk",
+    "subtitle": "Belarus",
+    "lat": 55.1904,
+    "lon": 30.2049
+   },
+   {
+    "name": "Taraz",
+    "subtitle": "Kazakhstan",
+    "lat": 42.89799,
+    "lon": 71.37334
+   },
+   {
+    "name": "Tete",
+    "subtitle": "Mozambique",
+    "lat": -16.15639,
+    "lon": 33.58667
+   },
+   {
+    "name": "Misratah",
+    "subtitle": "Libya",
+    "lat": 32.37535,
+    "lon": 15.09254
+   },
+   {
+    "name": "Kyzylorda",
+    "subtitle": "Kazakhstan",
+    "lat": 44.85278,
+    "lon": 65.50917
+   }
+  ]
+ },
+ {
+  "level": 10,
+  "title": "Cities: The Final Stretch",
+  "description": "The hardest capitals and famous cities left.",
+  "pass_avg": 680,
+  "kind": "city",
+  "places": [
+   {
+    "name": "Mahilyow",
+    "subtitle": "Belarus",
+    "lat": 53.90876,
+    "lon": 30.34044
+   },
+   {
+    "name": "Yunusobod",
+    "subtitle": "Uzbekistan",
+    "lat": 41.37139,
+    "lon": 69.27944
+   },
+   {
+    "name": "Ras Al Khaimah",
+    "subtitle": "United Arab Emirates",
+    "lat": 25.78953,
+    "lon": 55.9432
+   },
+   {
+    "name": "Bahir Dar",
+    "subtitle": "Ethiopia",
+    "lat": 11.59364,
+    "lon": 37.39077
+   },
+   {
+    "name": "Quelimane",
+    "subtitle": "Mozambique",
+    "lat": -17.87861,
+    "lon": 36.88833
+   },
+   {
+    "name": "Sikasso",
+    "subtitle": "Mali",
+    "lat": 11.31755,
+    "lon": -5.66654
+   },
+   {
+    "name": "Bimbo",
+    "subtitle": "Central African Republic",
+    "lat": 4.25671,
+    "lon": 18.41583
+   },
+   {
+    "name": "Kalemyo",
+    "subtitle": "Myanmar",
+    "lat": 23.19014,
+    "lon": 94.06405
+   },
+   {
+    "name": "Camagüey",
+    "subtitle": "Cuba",
+    "lat": 21.38083,
+    "lon": -77.91694
+   },
+   {
+    "name": "Brest",
+    "subtitle": "Belarus",
+    "lat": 52.10894,
+    "lon": 23.71749
+   },
+   {
+    "name": "Corrientes",
+    "subtitle": "Argentina",
+    "lat": -27.46784,
+    "lon": -58.8344
+   },
+   {
+    "name": "Hŭngnam",
+    "subtitle": "North Korea",
+    "lat": 39.84198,
+    "lon": 127.63206
+   },
+   {
+    "name": "Toamasina",
+    "subtitle": "Madagascar",
+    "lat": -18.1492,
+    "lon": 49.40234
+   },
+   {
+    "name": "Kosti",
+    "subtitle": "Sudan",
+    "lat": 13.1629,
+    "lon": 32.66347
+   },
+   {
+    "name": "Doha",
+    "subtitle": "Qatar",
+    "lat": 25.28545,
+    "lon": 51.53096
+   },
+   {
+    "name": "Dire Dawa",
+    "subtitle": "Ethiopia",
+    "lat": 9.59306,
+    "lon": 41.86611
+   },
+   {
+    "name": "Annaba",
+    "subtitle": "Algeria",
+    "lat": 36.9,
+    "lon": 7.76667
+   },
+   {
+    "name": "Nice",
+    "subtitle": "France",
+    "lat": 43.70313,
+    "lon": 7.26608
+   },
+   {
+    "name": "Serekunda",
+    "subtitle": "Gambia",
+    "lat": 13.43833,
+    "lon": -16.67806
+   },
+   {
+    "name": "Kaesŏng",
+    "subtitle": "North Korea",
+    "lat": 37.97083,
+    "lon": 126.55444
+   },
+   {
+    "name": "Lublin",
+    "subtitle": "Poland",
+    "lat": 51.25058,
+    "lon": 22.57009
+   },
+   {
+    "name": "Viña del Mar",
+    "subtitle": "Chile",
+    "lat": -33.02457,
+    "lon": -71.55183
+   },
+   {
+    "name": "Nukus",
+    "subtitle": "Uzbekistan",
+    "lat": 42.45861,
+    "lon": 59.60576
+   },
+   {
+    "name": "Blida",
+    "subtitle": "Algeria",
+    "lat": 36.47004,
+    "lon": 2.8277
+   },
+   {
+    "name": "Ganja",
+    "subtitle": "Azerbaijan",
+    "lat": 40.68157,
+    "lon": 46.36134
+   },
+   {
+    "name": "Bydgoszcz",
+    "subtitle": "Poland",
+    "lat": 53.1235,
+    "lon": 18.00762
+   },
+   {
+    "name": "Oral",
+    "subtitle": "Kazakhstan",
+    "lat": 51.24601,
+    "lon": 51.42558
+   },
+   {
+    "name": "Soyapango",
+    "subtitle": "El Salvador",
+    "lat": 13.71024,
+    "lon": -89.13989
+   },
+   {
+    "name": "Guédiawaye",
+    "subtitle": "Senegal",
+    "lat": 14.77446,
+    "lon": -17.40212
+   },
+   {
+    "name": "Plovdiv",
+    "subtitle": "Bulgaria",
+    "lat": 42.15387,
+    "lon": 24.75001
+   },
+   {
+    "name": "Wŏnsan",
+    "subtitle": "North Korea",
+    "lat": 39.15278,
+    "lon": 127.44361
+   },
+   {
+    "name": "Pavlodar",
+    "subtitle": "Kazakhstan",
+    "lat": 52.27601,
+    "lon": 76.96881
+   },
+   {
+    "name": "Chipata",
+    "subtitle": "Zambia",
+    "lat": -13.63333,
+    "lon": 32.65
+   },
+   {
+    "name": "Chongjin",
+    "subtitle": "North Korea",
+    "lat": 41.79556,
+    "lon": 129.77583
+   },
+   {
+    "name": "Nantes",
+    "subtitle": "France",
+    "lat": 47.21725,
+    "lon": -1.55336
+   },
+   {
+    "name": "Espoo",
+    "subtitle": "Finland",
+    "lat": 60.2052,
+    "lon": 24.6522
+   },
+   {
+    "name": "Kikuyu",
+    "subtitle": "Kenya",
+    "lat": -1.24627,
+    "lon": 36.66291
+   },
+   {
+    "name": "Osh",
+    "subtitle": "Kyrgyzstan",
+    "lat": 40.52828,
+    "lon": 72.7985
+   },
+   {
+    "name": "Portoviejo",
+    "subtitle": "Ecuador",
+    "lat": -1.05764,
+    "lon": -80.45145
+   },
+   {
+    "name": "Man’gyŏngdae-ri",
+    "subtitle": "North Korea",
+    "lat": 38.99182,
+    "lon": 125.65871
+   },
+   {
+    "name": "San Miguelito",
+    "subtitle": "Panama",
+    "lat": 9.05032,
+    "lon": -79.47068
+   },
+   {
+    "name": "Holguín",
+    "subtitle": "Cuba",
+    "lat": 20.88722,
+    "lon": -76.26306
+   },
+   {
+    "name": "Zinder",
+    "subtitle": "Niger",
+    "lat": 13.80716,
+    "lon": 8.9881
+   },
+   {
+    "name": "Varna",
+    "subtitle": "Bulgaria",
+    "lat": 43.21912,
+    "lon": 27.91024
+   },
+   {
+    "name": "Marne La Vallée",
+    "subtitle": "France",
+    "lat": 48.83584,
+    "lon": 2.64241
+   },
+   {
+    "name": "Constanţa",
+    "subtitle": "Romania",
+    "lat": 44.18073,
+    "lon": 28.63432
+   },
+   {
+    "name": "New Delhi",
+    "subtitle": "India",
+    "lat": 28.62137,
+    "lon": 77.2148
+   },
+   {
+    "name": "Thessaloníki",
+    "subtitle": "Greece",
+    "lat": 40.64072,
+    "lon": 22.93493
+   },
+   {
+    "name": "Thiès",
+    "subtitle": "Senegal",
+    "lat": 14.78944,
+    "lon": -16.92602
+   },
+   {
+    "name": "Bari",
+    "subtitle": "Italy",
+    "lat": 41.12066,
+    "lon": 16.86982
+   },
+   {
+    "name": "Eloy Alfaro",
+    "subtitle": "Ecuador",
+    "lat": -2.16919,
+    "lon": -79.83987
+   },
+   {
+    "name": "Maroua",
+    "subtitle": "Cameroon",
+    "lat": 10.59095,
+    "lon": 14.31593
+   },
+   {
+    "name": "Port-de-Paix",
+    "subtitle": "Haiti",
+    "lat": 19.93984,
+    "lon": -72.83037
+   },
+   {
+    "name": "Graz",
+    "subtitle": "Austria",
+    "lat": 47.06733,
+    "lon": 15.44197
+   },
+   {
+    "name": "Ciudad del Este",
+    "subtitle": "Paraguay",
+    "lat": -25.5036,
+    "lon": -54.65067
+   },
+   {
+    "name": "Solwezi",
+    "subtitle": "Zambia",
+    "lat": -12.1688,
+    "lon": 26.38938
+   },
+   {
+    "name": "South Dublin",
+    "subtitle": "Ireland",
+    "lat": 53.29026,
+    "lon": -6.34151
+   },
+   {
+    "name": "Winejok",
+    "subtitle": "South Sudan",
+    "lat": 9.01222,
+    "lon": 27.57081
+   },
+   {
+    "name": "Port Moresby",
+    "subtitle": "Papua New Guinea",
+    "lat": -9.47723,
+    "lon": 147.15089
+   },
+   {
+    "name": "Yamoussoukro",
+    "subtitle": "Ivory Coast",
+    "lat": 6.82055,
+    "lon": -5.27674
+   },
+   {
+    "name": "Ljubljana",
+    "subtitle": "Slovenia",
+    "lat": 46.05108,
+    "lon": 14.50513
+   },
+   {
+    "name": "Porto-Novo",
+    "subtitle": "Benin",
+    "lat": 6.49646,
+    "lon": 2.60359
+   },
+   {
+    "name": "Gaborone",
+    "subtitle": "Botswana",
+    "lat": -24.65451,
+    "lon": 25.90859
+   },
+   {
+    "name": "Podgorica",
+    "subtitle": "Montenegro",
+    "lat": 42.44124,
+    "lon": 19.26309
+   },
+   {
+    "name": "Georgetown",
+    "subtitle": "Guyana",
+    "lat": 6.80448,
+    "lon": -58.15527
+   },
+   {
+    "name": "Nassau",
+    "subtitle": "Bahamas",
+    "lat": 25.05823,
+    "lon": -77.34306
+   },
+   {
+    "name": "Sucre",
+    "subtitle": "Bolivia",
+    "lat": -19.03332,
+    "lon": -65.26274
+   },
+   {
+    "name": "Paramaribo",
+    "subtitle": "Suriname",
+    "lat": 5.86638,
+    "lon": -55.16682
+   },
+   {
+    "name": "Nicosia",
+    "subtitle": "Cyprus",
+    "lat": 35.17284,
+    "lon": 33.35397
+   },
+   {
+    "name": "El Aaiún",
+    "subtitle": "Western Sahara",
+    "lat": 27.1418,
+    "lon": -13.18797
+   },
+   {
+    "name": "Malabo",
+    "subtitle": "Equatorial Guinea",
+    "lat": 3.75578,
+    "lon": 8.78166
+   },
+   {
+    "name": "Port Louis",
+    "subtitle": "Mauritius",
+    "lat": -20.16194,
+    "lon": 57.49889
+   },
+   {
+    "name": "Dili",
+    "subtitle": "Timor-Leste",
+    "lat": -8.55861,
+    "lon": 125.57361
+   },
+   {
+    "name": "Manama",
+    "subtitle": "Bahrain",
+    "lat": 26.22787,
+    "lon": 50.58565
+   },
+   {
+    "name": "Praia",
+    "subtitle": "Cape Verde",
+    "lat": 14.93152,
+    "lon": -23.51254
+   },
+   {
+    "name": "Willemstad",
+    "subtitle": "Curaçao",
+    "lat": 12.12246,
+    "lon": -68.88641
+   },
+   {
+    "name": "Bern",
+    "subtitle": "Switzerland",
+    "lat": 46.94809,
+    "lon": 7.44744
+   },
+   {
+    "name": "Reykjavik",
+    "subtitle": "Iceland",
+    "lat": 64.13548,
+    "lon": -21.89541
+   },
+   {
+    "name": "Malé",
+    "subtitle": "Maldives",
+    "lat": 4.17521,
+    "lon": 73.50916
+   },
+   {
+    "name": "Thimphu",
+    "subtitle": "Bhutan",
+    "lat": 27.46609,
+    "lon": 89.64191
+   },
+   {
+    "name": "Bridgetown",
+    "subtitle": "Barbados",
+    "lat": 13.10732,
+    "lon": -59.62021
+   },
+   {
+    "name": "Nouméa",
+    "subtitle": "New Caledonia",
+    "lat": -22.27407,
+    "lon": 166.44884
+   },
+   {
+    "name": "Suva",
+    "subtitle": "Fiji",
+    "lat": -18.13683,
+    "lon": 178.42531
+   },
+   {
+    "name": "Luxembourg",
+    "subtitle": "Luxembourg",
+    "lat": 49.60982,
+    "lon": 6.13268
+   },
+   {
+    "name": "Moroni",
+    "subtitle": "Comoros",
+    "lat": -11.70216,
+    "lon": 43.25506
+   },
+   {
+    "name": "Gitega",
+    "subtitle": "Burundi",
+    "lat": -3.42708,
+    "lon": 29.92463
+   },
+   {
+    "name": "Bandar Seri Begawan",
+    "subtitle": "Brunei",
+    "lat": 4.89035,
+    "lon": 114.94006
+   },
+   {
+    "name": "Kuwait City",
+    "subtitle": "Kuwait",
+    "lat": 29.367,
+    "lon": 47.97429
+   },
+   {
+    "name": "Honiara",
+    "subtitle": "Solomon Islands",
+    "lat": -9.43333,
+    "lon": 159.95
+   },
+   {
+    "name": "São Tomé",
+    "subtitle": "São Tomé and Príncipe",
+    "lat": 0.33756,
+    "lon": 6.7299
+   },
+   {
+    "name": "Saint John's",
+    "subtitle": "Antigua and Barbuda",
+    "lat": 17.12096,
+    "lon": -61.84329
+   },
+   {
+    "name": "Port of Spain",
+    "subtitle": "Trinidad and Tobago",
+    "lat": 10.66668,
+    "lon": -61.51889
+   },
+   {
+    "name": "Saipan",
+    "subtitle": "Northern Mariana Islands",
+    "lat": 15.21233,
+    "lon": 145.7545
+   },
+   {
+    "name": "Ramallah",
+    "subtitle": "Palestine",
+    "lat": 31.89964,
+    "lon": 35.20422
+   },
+   {
+    "name": "Apia",
+    "subtitle": "Samoa",
+    "lat": -13.83333,
+    "lon": -171.76666
+   },
+   {
+    "name": "South Tarawa",
+    "subtitle": "Kiribati",
+    "lat": 1.3278,
+    "lon": 172.97696
+   },
+   {
+    "name": "Banjul",
+    "subtitle": "Gambia",
+    "lat": 13.45274,
+    "lon": -16.57803
+   },
+   {
+    "name": "Port Vila",
+    "subtitle": "Vanuatu",
+    "lat": -17.73648,
+    "lon": 168.31366
+   },
+   {
+    "name": "Monaco",
+    "subtitle": "Monaco",
+    "lat": 43.73718,
+    "lon": 7.42145
+   },
+   {
+    "name": "San José",
+    "subtitle": "Costa Rica",
+    "lat": 10.95192,
+    "lon": -85.13572
+   },
+   {
+    "name": "Oranjestad",
+    "subtitle": "Aruba",
+    "lat": 12.52398,
+    "lon": -70.02703
+   },
+   {
+    "name": "George Town",
+    "subtitle": "Cayman Islands",
+    "lat": 19.2866,
+    "lon": -81.37436
+   },
+   {
+    "name": "Saint Helier",
+    "subtitle": "Jersey",
+    "lat": 49.18804,
+    "lon": -2.10491
+   },
+   {
+    "name": "Papeetē",
+    "subtitle": "French Polynesia",
+    "lat": -17.5347,
+    "lon": -149.56843
+   },
+   {
+    "name": "Douglas",
+    "subtitle": "Isle of Man",
+    "lat": 54.15,
+    "lon": -4.48333
+   },
+   {
+    "name": "Majuro",
+    "subtitle": "Marshall Islands",
+    "lat": 7.08971,
+    "lon": 171.38027
+   },
+   {
+    "name": "Kingstown",
+    "subtitle": "Saint Vincent and the Grenadines",
+    "lat": 13.15527,
+    "lon": -61.22742
+   },
+   {
+    "name": "Victoria",
+    "subtitle": "Seychelles",
+    "lat": -4.62001,
+    "lon": 55.45501
+   },
+   {
+    "name": "Nuku'alofa",
+    "subtitle": "Tonga",
+    "lat": -21.13683,
+    "lon": -175.20114
+   },
+   {
+    "name": "Andorra la Vella",
+    "subtitle": "Andorra",
+    "lat": 42.50779,
+    "lon": 1.52109
+   },
+   {
+    "name": "Castries",
+    "subtitle": "Saint Lucia",
+    "lat": 13.9957,
+    "lon": -61.00614
+   },
+   {
+    "name": "Charlotte Amalie",
+    "subtitle": "United States Virgin Islands",
+    "lat": 18.3419,
+    "lon": -64.9307
+   },
+   {
+    "name": "Roseau",
+    "subtitle": "Dominica",
+    "lat": 15.30174,
+    "lon": -61.38808
+   },
+   {
+    "name": "St. Peter Port",
+    "subtitle": "Guernsey",
+    "lat": 49.45981,
+    "lon": -2.53527
+   },
+   {
+    "name": "Nuuk",
+    "subtitle": "Greenland",
+    "lat": 64.18347,
+    "lon": -51.72157
+   },
+   {
+    "name": "Belmopan",
+    "subtitle": "Belize",
+    "lat": 17.25376,
+    "lon": -88.76401
+   },
+   {
+    "name": "Avarua",
+    "subtitle": "Cook Islands",
+    "lat": -21.2075,
+    "lon": -159.77546
+   },
+   {
+    "name": "Tórshavn",
+    "subtitle": "Faroe Islands",
+    "lat": 62.00973,
+    "lon": -6.77164
+   },
+   {
+    "name": "Basseterre",
+    "subtitle": "Saint Kitts and Nevis",
+    "lat": 17.2955,
+    "lon": -62.72499
+   },
+   {
+    "name": "Pago Pago",
+    "subtitle": "American Samoa",
+    "lat": -14.27806,
+    "lon": -170.7025
+   },
+   {
+    "name": "City of Victoria",
+    "subtitle": "Hong Kong",
+    "lat": 22.28299,
+    "lon": 114.15846
+   },
+   {
+    "name": "Mariehamn",
+    "subtitle": "Åland Islands",
+    "lat": 60.09726,
+    "lon": 19.93481
+   },
+   {
+    "name": "Road Town",
+    "subtitle": "British Virgin Islands",
+    "lat": 18.42693,
+    "lon": -64.62079
+   },
+   {
+    "name": "St. George's",
+    "subtitle": "Grenada",
+    "lat": 12.05288,
+    "lon": -61.75226
+   },
+   {
+    "name": "Palikir",
+    "subtitle": "Micronesia",
+    "lat": 6.92477,
+    "lon": 158.16109
+   },
+   {
+    "name": "Valletta",
+    "subtitle": "Malta",
+    "lat": 35.89968,
+    "lon": 14.5148
+   },
+   {
+    "name": "Saint-Pierre",
+    "subtitle": "Saint Pierre and Miquelon",
+    "lat": 46.77914,
+    "lon": -56.1773
+   },
+   {
+    "name": "Gustavia",
+    "subtitle": "Saint Barthélemy",
+    "lat": 17.89618,
+    "lon": -62.84978
+   },
+   {
+    "name": "Marigot",
+    "subtitle": "Saint Martin",
+    "lat": 18.06819,
+    "lon": -63.08302
+   },
+   {
+    "name": "Vaduz",
+    "subtitle": "Liechtenstein",
+    "lat": 47.14151,
+    "lon": 9.52154
+   },
+   {
+    "name": "Lobamba",
+    "subtitle": "Eswatini",
+    "lat": -26.46667,
+    "lon": 31.2
+   },
+   {
+    "name": "City of San Marino",
+    "subtitle": "San Marino",
+    "lat": 43.93667,
+    "lon": 12.44639
+   },
+   {
+    "name": "Cockburn Town",
+    "subtitle": "Turks and Caicos Islands",
+    "lat": 21.46122,
+    "lon": -71.14188
+   },
+   {
+    "name": "Diego Garcia",
+    "subtitle": "British Indian Ocean Territory",
+    "lat": -7.26229,
+    "lon": 72.37676
+   },
+   {
+    "name": "Stanley",
+    "subtitle": "Falkland Islands",
+    "lat": -51.69382,
+    "lon": -57.85701
+   },
+   {
+    "name": "The Valley",
+    "subtitle": "Anguilla",
+    "lat": 18.21704,
+    "lon": -63.05783
+   },
+   {
+    "name": "Philipsburg",
+    "subtitle": "Sint Maarten",
+    "lat": 18.026,
+    "lon": -63.04582
+   },
+   {
+    "name": "Mata-Utu",
+    "subtitle": "Wallis and Futuna",
+    "lat": -13.28163,
+    "lon": -176.17453
+   },
+   {
+    "name": "Yaren",
+    "subtitle": "Nauru",
+    "lat": -0.55085,
+    "lon": 166.9252
+   },
+   {
+    "name": "Hagåtña",
+    "subtitle": "Guam",
+    "lat": 13.47567,
+    "lon": 144.74886
+   },
+   {
+    "name": "Hamilton",
+    "subtitle": "Bermuda",
+    "lat": 32.2949,
+    "lon": -64.78303
+   },
+   {
+    "name": "Kingston",
+    "subtitle": "Norfolk Island",
+    "lat": -29.05459,
+    "lon": 167.96628
+   },
+   {
+    "name": "Vatican City",
+    "subtitle": "Vatican City",
+    "lat": 41.90268,
+    "lon": 12.45414
+   },
+   {
+    "name": "Jamestown",
+    "subtitle": "Saint Helena, Ascension and Tristan da Cunha",
+    "lat": -15.92488,
+    "lon": -5.71816
+   },
+   {
+    "name": "Alofi",
+    "subtitle": "Niue",
+    "lat": -19.05294,
+    "lon": -169.91957
+   },
+   {
+    "name": "Adamstown",
+    "subtitle": "Pitcairn Islands",
+    "lat": -25.06597,
+    "lon": -130.10147
+   },
+   {
+    "name": "Port-aux-Français",
+    "subtitle": "French Southern and Antarctic Lands",
+    "lat": -49.34916,
+    "lon": 70.21937
+   },
+   {
+    "name": "King Edward Point",
+    "subtitle": "South Georgia",
+    "lat": -54.28111,
+    "lon": -36.5092
+   },
+   {
+    "name": "Plymouth",
+    "subtitle": "Montserrat",
+    "lat": 16.70555,
+    "lon": -62.21292
+   },
+   {
+    "name": "Ngerulmud",
+    "subtitle": "Palau",
+    "lat": 7.50077,
+    "lon": 134.6238
+   }
+  ]
+ }
+]

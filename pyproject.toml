@@ -1,0 +1,27 @@
+[project]
+name = "geoterm"
+version = "0.1.0"
+description = "GeoTerm: find countries and cities on a gridded world map, in the terminal, with vim keys (the Geo Guesser game from gdgarcia.ca)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "DATA_LICENSE.md"]
+authors = [
+    { name = "Guilherme D. Garcia", email = "guilherme.garcia@lli.ulaval.ca" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "textual>=8.2.8",
+]
+
+[project.scripts]
+geoterm = "geoterm.cli:main"
+geo-guesser = "geoterm.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
