@@ -34,6 +34,17 @@ projects Conjugo (`~/Repos/conj`) and Lexis (`~/Repos/lexis`): same repo style, 
 - Map glyphs: octant blocks by default (Ghostty draws them), `--braille` fallback.
   Cells scale with the window (`mapview.fit`), at least 2 × 1 characters.
 
+## Footer
+
+`footer.py` (`KeyFooter`) replaces Textual's `Footer`, which leaks its old keys; same file in all the sibling apps.
+
+## Memory mode
+
+`lean.py` (same file in all the sibling apps; user, 2026-12-25): the TUI starts itself
+again, once, with `MallocSpaceEfficient=1`, which macOS's malloc reads only as a program starts. After some use
+it takes 38 MB, not 46, for about 15 ms at start. Hence no heavy import at the top of `cli.py`, and a lazy
+`__version__` (`__init__.py`); both tested. Measure with the physical footprint, not RSS.
+
 ## Screenshot
 
 `docs/screenshot.png` (the only one, by the user's choice) is a CleanShot capture the

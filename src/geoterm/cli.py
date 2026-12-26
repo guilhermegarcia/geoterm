@@ -6,7 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from . import NAME, __version__
+from . import NAME, lean
 
 
 def main() -> None:
@@ -14,8 +14,14 @@ def main() -> None:
     parser.add_argument("--all", action="store_true", help="open every level, passed or not")
     parser.add_argument("--braille", action="store_true",
                         help="draw the map with braille dots, for terminals or fonts without octant blocks")
-    parser.add_argument("--version", action="version", version=f"{NAME} {__version__}")
+    parser.add_argument("--version", action="store_true", help="show the version and exit")
     args = parser.parse_args()
+    if args.version:
+        from . import __version__  # not at the top: see __init__.py
+
+        print(f"{NAME} {__version__}")
+        return
+    lean.relaunch()
 
     from . import mapview
     from .app import GeoTermApp

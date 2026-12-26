@@ -11,10 +11,11 @@ from textual.app import App, ComposeResult
 from textual.binding import Binding
 from textual.containers import Vertical
 from textual.screen import ModalScreen, Screen
-from textual.widgets import Footer, OptionList, Static
+from textual.widgets import OptionList, Static
 from textual.widgets.option_list import Option
 
 from . import AUTHOR, NAME, WEBSITE, __version__
+from .footer import KeyFooter
 from .grid import COLS, FREE_SECONDS, ROUND_SECONDS, ROWS, Cell, distance_km, parse, partial, score, speed_factor
 from .mapview import MapView, fit
 from .palette import BLUE, FG_GUTTER, GREEN, ORANGE, RED, YELLOW
@@ -145,7 +146,7 @@ class MenuScreen(Screen):
             yield Static(f"[b $accent]{NAME}[/]  [dim]find the place on the grid · Enter to play · ? for the rules[/dim]",
                          id="brand")
             yield OptionList(id="levels")
-        yield Footer(compact=True, show_command_palette=False)
+        yield KeyFooter(compact=True, show_command_palette=False)
 
     def on_mount(self) -> None:
         self.refresh_levels()
@@ -249,7 +250,7 @@ class GameScreen(Screen):
             yield Static(id="clock")
             yield MapView(id="map")
             yield Static(id="entry")
-        yield Footer(compact=True, show_command_palette=False)
+        yield KeyFooter(compact=True, show_command_palette=False)
 
     def on_mount(self) -> None:
         self.set_interval(0.1, self.tick)
@@ -581,7 +582,7 @@ class SummaryScreen(Screen):
         with Vertical(id="summary"):
             yield Static(self.banner(), id="verdict", classes="passed" if self.passed else "failed")
             yield Static(t, id="rounds")
-        yield Footer(compact=True, show_command_palette=False)
+        yield KeyFooter(compact=True, show_command_palette=False)
 
     def action_go(self) -> None:
         if self.passed and self.next:
