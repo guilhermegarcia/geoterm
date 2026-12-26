@@ -1,6 +1,6 @@
 [project]
 name = "geoterm"
-version = "0.1.0"
+version = "0.1.1"
 description = "GeoTerm: find countries and cities on a gridded world map, in the terminal, with vim keys (the Geo Guesser game from gdgarcia.ca)"
 readme = "README.md"
 license = "MIT"
